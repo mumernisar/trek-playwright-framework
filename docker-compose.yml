@@ -1,0 +1,37 @@
+# Both TREK releases, side by side. All data lives in memory and is gone after `npm run app:down`.
+#   trek-old  4.3.2  http://localhost:3002   the version with real bugs
+#   trek-new  4.3.3  http://localhost:3003   the release that fixes them
+x-trek: &trek
+  environment:
+    NODE_ENV: production
+    PORT: 3000
+    TZ: UTC
+    ADMIN_EMAIL: ${TREK_ADMIN_EMAIL:-admin@trek.test}
+    ADMIN_PASSWORD: ${TREK_ADMIN_BOOT_PASSWORD:-Boot-Pass-2026!}
+    COOKIE_SECURE: "false"      # WebKit drops Secure cookies on http://localhost
+    TRUST_PROXY: "1"            # lets a test use its own X-Forwarded-For, so logins are counted per test
+    TREK_PLACES_ENABLED: "false"
+  # The server must not fetch live exchange rates: results have to be repeatable.
+  extra_hosts:
+    - "api.frankfurter.dev:127.0.0.1"
+  tmpfs:
+    - /app/data
+    - /app/uploads
+  healthcheck:
+    test: ["CMD", "wget", "-qO-", "http://localhost:3000/api/health"]
+    interval: 3s
+    timeout: 5s
+    retries: 30
+    start_period: 5s
+
+services:
+  trek-old:
+    <<: *trek
+    image: mauriceboe/trek:4.3.2
+    container_name: trek-old
+    ports: ["127.0.0.1:3002:3000"]
+  trek-new:
+    <<: *trek
+    image: mauriceboe/trek:4.3.3
+    container_name: trek-new
+    ports: ["127.0.0.1:3003:3000"]
