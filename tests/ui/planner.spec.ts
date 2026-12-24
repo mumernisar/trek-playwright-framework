@@ -25,7 +25,7 @@ test.describe('Trip planner', { tag: '@regression' }, () => {
     const saved = page.waitForResponse(r => r.url().includes('/assignments') && r.request().method() === 'POST')
     await planner.place('Baltit Fort').dragTo(planner.day(1))
     expect((await saved).ok()).toBeTruthy()
-    // The dashboard-independent proof: the server now has the place on day 1.
+    // The real proof: the server now has the place on day 1.
     await expect
       .poll(async () => {
         const { days } = await (await api.request.get(`/api/trips/${trip.id}/days`)).json()
