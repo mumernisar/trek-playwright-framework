@@ -15,7 +15,7 @@ export class TripPlannerPage {
   readonly shareButton: Locator
 
   constructor(readonly page: Page) {
-    this.addPlaceButton = page.getByRole('button', { name: 'Add Place/Activity' })
+    this.addPlaceButton = page.getByRole('button', { name: 'Add Place/Activity' }).first() // an empty trip shows a second one
     this.placeName = page.getByPlaceholder('e.g. Eiffel Tower')
     this.latitude = page.getByPlaceholder('Latitude (e.g. 48.8566)')
     this.longitude = page.getByPlaceholder('Longitude (e.g. 2.3522)')
