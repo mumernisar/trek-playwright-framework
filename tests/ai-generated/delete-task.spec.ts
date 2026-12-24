@@ -10,14 +10,14 @@ test.describe('To-Do List', () => {
     await page.getByRole('button', { name: /^To-Do/ }).click()
 
     // 1. Create tasks 'Keep' and 'Remove'
-    await page.getByRole('button', { name: 'Add new task' }).click()
+    await page.getByRole('button', { name: 'New to-do entry' }).click()
     await page.getByRole('textbox', { name: 'Task name' }).fill('Keep')
     await page.getByRole('button', { name: 'Create task' }).click()
     await page.getByRole('button').filter({ hasText: /^$/ }).nth(3).click()
-    await page.getByRole('button', { name: 'Add new task' }).click()
+    await page.getByRole('button', { name: 'New to-do entry' }).click()
     await page.getByRole('textbox', { name: 'Task name' }).fill('Remove')
     await page.getByRole('button', { name: 'Create task' }).click()
-    await expect(page.getByText('0 / 2 completed')).toBeVisible()
+    await expect(page.getByText('0 of 2 completed')).toBeVisible()
     await expect(page.getByRole('button', { name: 'To-Do 2' })).toBeVisible()
 
     // 2. Open 'Remove' and use its delete action (the details panel opens after creation)
