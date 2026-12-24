@@ -7,3 +7,5 @@ blob-report/
 results/
 .DS_Store
 ~$*
+.ai-raw/
+.playwright-mcp/

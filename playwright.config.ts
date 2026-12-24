@@ -3,7 +3,7 @@ import { ADMIN_STATE, BASE_URL, TARGET, VERSION } from './src/env'
 
 const evidence = process.env.EVIDENCE === '1' // record everything, not only failures
 const signedIn = { storageState: ADMIN_STATE }
-const everyBrowser = /tests\/(ui|mocking|manual|ai-generated|defects)\/.*\.spec\.ts/
+const everyBrowser = /tests\/((ui|mocking|manual|ai-generated|defects)\/.*|seed)\.spec\.ts/
 
 export default defineConfig({
   testDir: './tests',
