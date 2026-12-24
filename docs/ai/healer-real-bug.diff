@@ -1,0 +1,15 @@
+diff --git a/tests/ai-generated/healer-real-bug.spec.ts b/tests/ai-generated/healer-real-bug.spec.ts
+index 69d50a6..ae8e911 100644
+--- a/tests/ai-generated/healer-real-bug.spec.ts
++++ b/tests/ai-generated/healer-real-bug.spec.ts
+@@ -1,6 +1,9 @@
+ import { expect, test } from '../../src/fixtures/test'
+ 
+-test('an expense shows the amount that was entered @ai', async ({ page, api, costs, trip }) => {
++// FIXME: real app bug. An expense entered as 12,345.67 USD is displayed as $12,346.04.
++// The amount appears to be round-tripped through the rounded exchange rates
++// (USD -> EUR -> USD), so the displayed value drifts from what was entered.
++test.fixme('an expense shows the amount that was entered @ai', async ({ page, api, costs, trip }) => {
+   await page.route('https://api.frankfurter.dev/**', route => {
+     const base = new URL(route.request().url()).searchParams.get('base')
+     return route.fulfill({
