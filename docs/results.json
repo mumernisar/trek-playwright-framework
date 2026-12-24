@@ -1,0 +1,2112 @@
+{
+ "old": {
+  "version": "4.3.2",
+  "date": "2026-12-24T07:36:06.871Z",
+  "ms": 360016,
+  "tests": [
+   {
+    "id": "AI-01",
+    "title": "AI-01 Add a task with all fields",
+    "file": "tests/ai-generated/add-task.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 11841
+   },
+   {
+    "id": "AI-01",
+    "title": "AI-01 Add a task with all fields",
+    "file": "tests/ai-generated/add-task.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 11970
+   },
+   {
+    "id": "AI-02",
+    "title": "AI-02 Complete and uncomplete tasks",
+    "file": "tests/ai-generated/complete-task.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 15698
+   },
+   {
+    "id": "AI-02",
+    "title": "AI-02 Complete and uncomplete tasks",
+    "file": "tests/ai-generated/complete-task.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 16157
+   },
+   {
+    "id": "AI-04",
+    "title": "AI-04 Delete tasks",
+    "file": "tests/ai-generated/delete-task.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 12451
+   },
+   {
+    "id": "AI-04",
+    "title": "AI-04 Delete tasks",
+    "file": "tests/ai-generated/delete-task.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 12783
+   },
+   {
+    "id": "AI-03",
+    "title": "AI-03 Prioritise and sort tasks",
+    "file": "tests/ai-generated/priority-sort.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 21829
+   },
+   {
+    "id": "AI-03",
+    "title": "AI-03 Prioritise and sort tasks",
+    "file": "tests/ai-generated/priority-sort.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 22471
+   },
+   {
+    "id": "TC-59",
+    "title": "TC-59 recorded trip creation, refactored",
+    "file": "tests/codegen/refactored.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 3305
+   },
+   {
+    "id": "TC-59",
+    "title": "TC-59 recorded trip creation, refactored",
+    "file": "tests/codegen/refactored.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 3743
+   },
+   {
+    "id": "TC-50",
+    "title": "TC-50 an expense shows the amount that was entered",
+    "file": "tests/defects/defects.spec.ts",
+    "browser": "chrome",
+    "outcome": "bug",
+    "ms": 13336
+   },
+   {
+    "id": "TC-50",
+    "title": "TC-50 an expense shows the amount that was entered",
+    "file": "tests/defects/defects.spec.ts",
+    "browser": "webkit",
+    "outcome": "bug",
+    "ms": 14059
+   },
+   {
+    "id": "TC-51",
+    "title": "TC-51 a server error is not reported as an expired link",
+    "file": "tests/defects/defects.spec.ts",
+    "browser": "chrome",
+    "outcome": "bug",
+    "ms": 10003
+   },
+   {
+    "id": "TC-51",
+    "title": "TC-51 a server error is not reported as an expired link",
+    "file": "tests/defects/defects.spec.ts",
+    "browser": "webkit",
+    "outcome": "bug",
+    "ms": 10379
+   },
+   {
+    "id": "TC-52",
+    "title": "TC-52 map pins still open after the map was dragged",
+    "file": "tests/defects/defects.spec.ts",
+    "browser": "chrome",
+    "outcome": "bug",
+    "ms": 15391
+   },
+   {
+    "id": "TC-52",
+    "title": "TC-52 map pins still open after the map was dragged",
+    "file": "tests/defects/defects.spec.ts",
+    "browser": "webkit",
+    "outcome": "bug",
+    "ms": 15336
+   },
+   {
+    "id": "TC-53",
+    "title": "TC-53 an expense without an exchange rate is not counted 1:1",
+    "file": "tests/defects/defects.spec.ts",
+    "browser": "chrome",
+    "outcome": "bug",
+    "ms": 5240
+   },
+   {
+    "id": "TC-53",
+    "title": "TC-53 an expense without an exchange rate is not counted 1:1",
+    "file": "tests/defects/defects.spec.ts",
+    "browser": "webkit",
+    "outcome": "bug",
+    "ms": 4945
+   },
+   {
+    "id": "TC-54",
+    "title": "TC-54 a place cannot be saved outside the world",
+    "file": "tests/defects/found-by-us.spec.ts",
+    "browser": "chrome",
+    "outcome": "bug",
+    "ms": 7255
+   },
+   {
+    "id": "TC-54",
+    "title": "TC-54 a place cannot be saved outside the world",
+    "file": "tests/defects/found-by-us.spec.ts",
+    "browser": "webkit",
+    "outcome": "bug",
+    "ms": 6322
+   },
+   {
+    "id": "TC-55",
+    "title": "TC-55 a tick box tells screen readers what it is for",
+    "file": "tests/defects/found-by-us.spec.ts",
+    "browser": "chrome",
+    "outcome": "bug",
+    "ms": 13290
+   },
+   {
+    "id": "TC-55",
+    "title": "TC-55 a tick box tells screen readers what it is for",
+    "file": "tests/defects/found-by-us.spec.ts",
+    "browser": "webkit",
+    "outcome": "bug",
+    "ms": 13363
+   },
+   {
+    "id": "TC-56",
+    "title": "TC-56 a trip cannot use a currency that does not exist",
+    "file": "tests/defects/found-by-us.spec.ts",
+    "browser": "chrome",
+    "outcome": "bug",
+    "ms": 281
+   },
+   {
+    "id": "TC-56",
+    "title": "TC-56 a trip cannot use a currency that does not exist",
+    "file": "tests/defects/found-by-us.spec.ts",
+    "browser": "webkit",
+    "outcome": "bug",
+    "ms": 430
+   },
+   {
+    "id": "TC-57",
+    "title": "TC-57 add a task",
+    "file": "tests/manual/todo.spec.ts",
+    "browser": "chrome",
+    "outcome": "todo",
+    "ms": 0
+   },
+   {
+    "id": "TC-57",
+    "title": "TC-57 add a task",
+    "file": "tests/manual/todo.spec.ts",
+    "browser": "webkit",
+    "outcome": "todo",
+    "ms": 0
+   },
+   {
+    "id": "TC-58",
+    "title": "TC-58 complete a task",
+    "file": "tests/manual/todo.spec.ts",
+    "browser": "chrome",
+    "outcome": "todo",
+    "ms": 0
+   },
+   {
+    "id": "TC-58",
+    "title": "TC-58 complete a task",
+    "file": "tests/manual/todo.spec.ts",
+    "browser": "webkit",
+    "outcome": "todo",
+    "ms": 0
+   },
+   {
+    "id": "TC-41",
+    "title": "TC-41 the dashboard with no trips",
+    "file": "tests/mocking/network.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 1420
+   },
+   {
+    "id": "TC-41",
+    "title": "TC-41 the dashboard with no trips",
+    "file": "tests/mocking/network.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 1745
+   },
+   {
+    "id": "TC-42",
+    "title": "TC-42 a server error shows a message and a retry",
+    "file": "tests/mocking/network.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 1432
+   },
+   {
+    "id": "TC-42",
+    "title": "TC-42 a server error shows a message and a retry",
+    "file": "tests/mocking/network.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 2486
+   },
+   {
+    "id": "TC-43",
+    "title": "TC-43 a changed answer: one real response, edited on the way",
+    "file": "tests/mocking/network.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 728
+   },
+   {
+    "id": "TC-43",
+    "title": "TC-43 a changed answer: one real response, edited on the way",
+    "file": "tests/mocking/network.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 1853
+   },
+   {
+    "id": "TC-44",
+    "title": "TC-44 a slow server does not lose the expense",
+    "file": "tests/mocking/network.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 8333
+   },
+   {
+    "id": "TC-44",
+    "title": "TC-44 a slow server does not lose the expense",
+    "file": "tests/mocking/network.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 8465
+   },
+   {
+    "id": "",
+    "title": "seed",
+    "file": "tests/seed.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 4250
+   },
+   {
+    "id": "",
+    "title": "seed",
+    "file": "tests/seed.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 4528
+   },
+   {
+    "id": "TC-04",
+    "title": "TC-04 logging out ends the session",
+    "file": "tests/ui/auth.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 2599
+   },
+   {
+    "id": "TC-04",
+    "title": "TC-04 logging out ends the session",
+    "file": "tests/ui/auth.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 3627
+   },
+   {
+    "id": "TC-01",
+    "title": "TC-01 valid login opens the dashboard",
+    "file": "tests/ui/auth.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 5880
+   },
+   {
+    "id": "TC-01",
+    "title": "TC-01 valid login opens the dashboard",
+    "file": "tests/ui/auth.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 6287
+   },
+   {
+    "id": "TC-02",
+    "title": "TC-02 login is refused: wrong password",
+    "file": "tests/ui/auth.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 3032
+   },
+   {
+    "id": "TC-02",
+    "title": "TC-02 login is refused: wrong password",
+    "file": "tests/ui/auth.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 3455
+   },
+   {
+    "id": "TC-02",
+    "title": "TC-02 login is refused: unknown email",
+    "file": "tests/ui/auth.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 3335
+   },
+   {
+    "id": "TC-02",
+    "title": "TC-02 login is refused: unknown email",
+    "file": "tests/ui/auth.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 3203
+   },
+   {
+    "id": "TC-02",
+    "title": "TC-02 login is refused: SQL injection text",
+    "file": "tests/ui/auth.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 3144
+   },
+   {
+    "id": "TC-02",
+    "title": "TC-02 login is refused: SQL injection text",
+    "file": "tests/ui/auth.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 3364
+   },
+   {
+    "id": "TC-03",
+    "title": "TC-03 a protected page sends visitors to login and back",
+    "file": "tests/ui/auth.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 6483
+   },
+   {
+    "id": "TC-03",
+    "title": "TC-03 a protected page sends visitors to login and back",
+    "file": "tests/ui/auth.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 6384
+   },
+   {
+    "id": "TC-05",
+    "title": "TC-05 the admin page is closed to normal users",
+    "file": "tests/ui/auth.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 1377
+   },
+   {
+    "id": "TC-05",
+    "title": "TC-05 the admin page is closed to normal users",
+    "file": "tests/ui/auth.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 1798
+   },
+   {
+    "id": "TC-21",
+    "title": "TC-21 add an expense through the form",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 7215
+   },
+   {
+    "id": "TC-21",
+    "title": "TC-21 add an expense through the form",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 7809
+   },
+   {
+    "id": "TC-22",
+    "title": "TC-22 the form cannot be saved until it is filled in",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 5949
+   },
+   {
+    "id": "TC-22",
+    "title": "TC-22 the form cannot be saved until it is filled in",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 5746
+   },
+   {
+    "id": "TC-23",
+    "title": "TC-23 100.00 EUR is shown as $115.51",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 3539
+   },
+   {
+    "id": "TC-23",
+    "title": "TC-23 100.00 EUR is shown as $115.51",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 4171
+   },
+   {
+    "id": "TC-23",
+    "title": "TC-23 85.00 GBP is shown as $115.51",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 3961
+   },
+   {
+    "id": "TC-23",
+    "title": "TC-23 85.00 GBP is shown as $115.51",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 4126
+   },
+   {
+    "id": "TC-23",
+    "title": "TC-23 16000 JPY is shown as $115.51",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 3540
+   },
+   {
+    "id": "TC-23",
+    "title": "TC-23 16000 JPY is shown as $115.51",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 4117
+   },
+   {
+    "id": "TC-23",
+    "title": "TC-23 64000 PKR is shown as $231.02",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 3942
+   },
+   {
+    "id": "TC-23",
+    "title": "TC-23 64000 PKR is shown as $231.02",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 4918
+   },
+   {
+    "id": "TC-23",
+    "title": "TC-23 250.00 USD is shown as $250.00",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 3963
+   },
+   {
+    "id": "TC-23",
+    "title": "TC-23 250.00 USD is shown as $250.00",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 4273
+   },
+   {
+    "id": "TC-24",
+    "title": "TC-24 search narrows the list",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 4974
+   },
+   {
+    "id": "TC-24",
+    "title": "TC-24 search narrows the list",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 4898
+   },
+   {
+    "id": "TC-25",
+    "title": "TC-25 export the expenses as CSV",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 4560
+   },
+   {
+    "id": "TC-25",
+    "title": "TC-25 export the expenses as CSV",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 4671
+   },
+   {
+    "id": "TC-26",
+    "title": "TC-26 upload a file",
+    "file": "tests/ui/files-sharing.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 5086
+   },
+   {
+    "id": "TC-26",
+    "title": "TC-26 upload a file",
+    "file": "tests/ui/files-sharing.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 5368
+   },
+   {
+    "id": "TC-27",
+    "title": "TC-27 a downloaded file has the same content",
+    "file": "tests/ui/files-sharing.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 4633
+   },
+   {
+    "id": "TC-27",
+    "title": "TC-27 a downloaded file has the same content",
+    "file": "tests/ui/files-sharing.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 4358
+   },
+   {
+    "id": "TC-28",
+    "title": "TC-28 a visitor can open a share link without an account",
+    "file": "tests/ui/files-sharing.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 5856
+   },
+   {
+    "id": "TC-28",
+    "title": "TC-28 a visitor can open a share link without an account",
+    "file": "tests/ui/files-sharing.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 6167
+   },
+   {
+    "id": "TC-29",
+    "title": "TC-29 a deleted share link stops working",
+    "file": "tests/ui/files-sharing.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 1119
+   },
+   {
+    "id": "TC-29",
+    "title": "TC-29 a deleted share link stops working",
+    "file": "tests/ui/files-sharing.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 1394
+   },
+   {
+    "id": "TC-33",
+    "title": "TC-33 role, CSS and XPath find the same elements",
+    "file": "tests/ui/locators.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 1767
+   },
+   {
+    "id": "TC-33",
+    "title": "TC-33 role, CSS and XPath find the same elements",
+    "file": "tests/ui/locators.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 2105
+   },
+   {
+    "id": "TC-17",
+    "title": "TC-17 add an item with the keyboard",
+    "file": "tests/ui/packing.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 5263
+   },
+   {
+    "id": "TC-17",
+    "title": "TC-17 add an item with the keyboard",
+    "file": "tests/ui/packing.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 6179
+   },
+   {
+    "id": "TC-18",
+    "title": "TC-18 ticking items moves the progress",
+    "file": "tests/ui/packing.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 4900
+   },
+   {
+    "id": "TC-18",
+    "title": "TC-18 ticking items moves the progress",
+    "file": "tests/ui/packing.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 5672
+   },
+   {
+    "id": "TC-19",
+    "title": "TC-19 the Open and Done filters split the list",
+    "file": "tests/ui/packing.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 5294
+   },
+   {
+    "id": "TC-19",
+    "title": "TC-19 the Open and Done filters split the list",
+    "file": "tests/ui/packing.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 6597
+   },
+   {
+    "id": "TC-20",
+    "title": "TC-20 delete an item",
+    "file": "tests/ui/packing.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 5255
+   },
+   {
+    "id": "TC-20",
+    "title": "TC-20 delete an item",
+    "file": "tests/ui/packing.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 5779
+   },
+   {
+    "id": "TC-13",
+    "title": "TC-13 add a place with coordinates",
+    "file": "tests/ui/planner.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 6260
+   },
+   {
+    "id": "TC-13",
+    "title": "TC-13 add a place with coordinates",
+    "file": "tests/ui/planner.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 6588
+   },
+   {
+    "id": "TC-14",
+    "title": "TC-14 searching filters the place list",
+    "file": "tests/ui/planner.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 4171
+   },
+   {
+    "id": "TC-14",
+    "title": "TC-14 searching filters the place list",
+    "file": "tests/ui/planner.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 4638
+   },
+   {
+    "id": "TC-15",
+    "title": "TC-15 drag a place onto a day",
+    "file": "tests/ui/planner.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 3953
+   },
+   {
+    "id": "TC-15",
+    "title": "TC-15 drag a place onto a day",
+    "file": "tests/ui/planner.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 5271
+   },
+   {
+    "id": "TC-16",
+    "title": "TC-16 clicking a pin opens the place",
+    "file": "tests/ui/planner.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 3309
+   },
+   {
+    "id": "TC-16",
+    "title": "TC-16 clicking a pin opens the place",
+    "file": "tests/ui/planner.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 4176
+   },
+   {
+    "id": "TC-30",
+    "title": "TC-30 dark mode is remembered after a reload",
+    "file": "tests/ui/settings-admin.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 2632
+   },
+   {
+    "id": "TC-30",
+    "title": "TC-30 dark mode is remembered after a reload",
+    "file": "tests/ui/settings-admin.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 3817
+   },
+   {
+    "id": "TC-31",
+    "title": "TC-31 the language can be changed",
+    "file": "tests/ui/settings-admin.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 2889
+   },
+   {
+    "id": "TC-31",
+    "title": "TC-31 the language can be changed",
+    "file": "tests/ui/settings-admin.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 3451
+   },
+   {
+    "id": "TC-32",
+    "title": "TC-32 the user list shows each account and its role",
+    "file": "tests/ui/settings-admin.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 2093
+   },
+   {
+    "id": "TC-32",
+    "title": "TC-32 the user list shows each account and its role",
+    "file": "tests/ui/settings-admin.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 2033
+   },
+   {
+    "id": "TC-06",
+    "title": "TC-06 create a trip",
+    "file": "tests/ui/trips.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 3645
+   },
+   {
+    "id": "TC-06",
+    "title": "TC-06 create a trip",
+    "file": "tests/ui/trips.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 4822
+   },
+   {
+    "id": "TC-07",
+    "title": "TC-07 a trip needs a title",
+    "file": "tests/ui/trips.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 3280
+   },
+   {
+    "id": "TC-07",
+    "title": "TC-07 a trip needs a title",
+    "file": "tests/ui/trips.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 3303
+   },
+   {
+    "id": "TC-08",
+    "title": "TC-08 rename a trip",
+    "file": "tests/ui/trips.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 5035
+   },
+   {
+    "id": "TC-08",
+    "title": "TC-08 rename a trip",
+    "file": "tests/ui/trips.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 5381
+   },
+   {
+    "id": "TC-09",
+    "title": "TC-09 delete asks first, then removes the trip",
+    "file": "tests/ui/trips.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 6118
+   },
+   {
+    "id": "TC-09",
+    "title": "TC-09 delete asks first, then removes the trip",
+    "file": "tests/ui/trips.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 7788
+   },
+   {
+    "id": "TC-10",
+    "title": "TC-10 an archived trip moves to the Archived filter",
+    "file": "tests/ui/trips.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 3918
+   },
+   {
+    "id": "TC-10",
+    "title": "TC-10 an archived trip moves to the Archived filter",
+    "file": "tests/ui/trips.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 5184
+   },
+   {
+    "id": "TC-11",
+    "title": "TC-11 open a trip, then back, forward and reload",
+    "file": "tests/ui/trips.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 7168
+   },
+   {
+    "id": "TC-11",
+    "title": "TC-11 open a trip, then back, forward and reload",
+    "file": "tests/ui/trips.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 9388
+   },
+   {
+    "id": "TC-12",
+    "title": "TC-12 the top bar reaches the main pages",
+    "file": "tests/ui/trips.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 4001
+   },
+   {
+    "id": "TC-12",
+    "title": "TC-12 the top bar reaches the main pages",
+    "file": "tests/ui/trips.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 7730
+   },
+   {
+    "id": "TC-34",
+    "title": "TC-34 trip life cycle: POST, GET, PUT, DELETE",
+    "file": "tests/api/api.spec.ts",
+    "browser": "api",
+    "outcome": "passed",
+    "ms": 275
+   },
+   {
+    "id": "TC-35",
+    "title": "TC-35 expense life cycle: POST, GET, PUT, DELETE",
+    "file": "tests/api/api.spec.ts",
+    "browser": "api",
+    "outcome": "passed",
+    "ms": 135
+   },
+   {
+    "id": "TC-36",
+    "title": "TC-36 PATCH stars a file and stars it off again",
+    "file": "tests/api/api.spec.ts",
+    "browser": "api",
+    "outcome": "passed",
+    "ms": 108
+   },
+   {
+    "id": "TC-37",
+    "title": "TC-37 requests without a session get 401",
+    "file": "tests/api/api.spec.ts",
+    "browser": "api",
+    "outcome": "passed",
+    "ms": 97
+   },
+   {
+    "id": "TC-38",
+    "title": "TC-38 one user cannot read, change or delete another user's trip",
+    "file": "tests/api/api.spec.ts",
+    "browser": "api",
+    "outcome": "passed",
+    "ms": 98
+   },
+   {
+    "id": "TC-39",
+    "title": "TC-39 a trip without a title gets 400",
+    "file": "tests/api/api.spec.ts",
+    "browser": "api",
+    "outcome": "passed",
+    "ms": 81
+   },
+   {
+    "id": "TC-40",
+    "title": "TC-40 the 11th login attempt in a row is blocked",
+    "file": "tests/api/api.spec.ts",
+    "browser": "api",
+    "outcome": "passed",
+    "ms": 4020
+   },
+   {
+    "id": "TC-45",
+    "title": "TC-45 login page",
+    "file": "tests/visual/visual.spec.ts",
+    "browser": "visual",
+    "outcome": "passed",
+    "ms": 1597
+   },
+   {
+    "id": "TC-46",
+    "title": "TC-46 dashboard, light and dark",
+    "file": "tests/visual/visual.spec.ts",
+    "browser": "visual",
+    "outcome": "passed",
+    "ms": 3067
+   },
+   {
+    "id": "TC-47",
+    "title": "TC-47 costs page",
+    "file": "tests/visual/visual.spec.ts",
+    "browser": "visual",
+    "outcome": "passed",
+    "ms": 4623
+   },
+   {
+    "id": "TC-48",
+    "title": "TC-48 the dashboard fits the screen: small phone",
+    "file": "tests/responsive/responsive.spec.ts",
+    "browser": "responsive",
+    "outcome": "passed",
+    "ms": 1461
+   },
+   {
+    "id": "TC-48",
+    "title": "TC-48 the dashboard fits the screen: phone",
+    "file": "tests/responsive/responsive.spec.ts",
+    "browser": "responsive",
+    "outcome": "passed",
+    "ms": 1269
+   },
+   {
+    "id": "TC-48",
+    "title": "TC-48 the dashboard fits the screen: tablet",
+    "file": "tests/responsive/responsive.spec.ts",
+    "browser": "responsive",
+    "outcome": "passed",
+    "ms": 1350
+   },
+   {
+    "id": "TC-48",
+    "title": "TC-48 the dashboard fits the screen: desktop",
+    "file": "tests/responsive/responsive.spec.ts",
+    "browser": "responsive",
+    "outcome": "passed",
+    "ms": 1528
+   },
+   {
+    "id": "TC-49",
+    "title": "TC-49 a trip has its menu at the bottom of the screen",
+    "file": "tests/responsive/responsive.spec.ts",
+    "browser": "responsive",
+    "outcome": "passed",
+    "ms": 3393
+   }
+  ]
+ },
+ "new": {
+  "version": "4.3.3",
+  "date": "2026-12-24T07:16:34.604Z",
+  "ms": 348296,
+  "tests": [
+   {
+    "id": "AI-01",
+    "title": "AI-01 Add a task with all fields",
+    "file": "tests/ai-generated/add-task.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 12192
+   },
+   {
+    "id": "AI-01",
+    "title": "AI-01 Add a task with all fields",
+    "file": "tests/ai-generated/add-task.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 11974
+   },
+   {
+    "id": "AI-02",
+    "title": "AI-02 Complete and uncomplete tasks",
+    "file": "tests/ai-generated/complete-task.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 16621
+   },
+   {
+    "id": "AI-02",
+    "title": "AI-02 Complete and uncomplete tasks",
+    "file": "tests/ai-generated/complete-task.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 15859
+   },
+   {
+    "id": "AI-04",
+    "title": "AI-04 Delete tasks",
+    "file": "tests/ai-generated/delete-task.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 12755
+   },
+   {
+    "id": "AI-04",
+    "title": "AI-04 Delete tasks",
+    "file": "tests/ai-generated/delete-task.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 13373
+   },
+   {
+    "id": "AI-03",
+    "title": "AI-03 Prioritise and sort tasks",
+    "file": "tests/ai-generated/priority-sort.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 23316
+   },
+   {
+    "id": "AI-03",
+    "title": "AI-03 Prioritise and sort tasks",
+    "file": "tests/ai-generated/priority-sort.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 23766
+   },
+   {
+    "id": "TC-59",
+    "title": "TC-59 recorded trip creation, refactored",
+    "file": "tests/codegen/refactored.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 2527
+   },
+   {
+    "id": "TC-59",
+    "title": "TC-59 recorded trip creation, refactored",
+    "file": "tests/codegen/refactored.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 4237
+   },
+   {
+    "id": "TC-50",
+    "title": "TC-50 an expense shows the amount that was entered",
+    "file": "tests/defects/defects.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 5635
+   },
+   {
+    "id": "TC-50",
+    "title": "TC-50 an expense shows the amount that was entered",
+    "file": "tests/defects/defects.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 4441
+   },
+   {
+    "id": "TC-51",
+    "title": "TC-51 a server error is not reported as an expired link",
+    "file": "tests/defects/defects.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 3595
+   },
+   {
+    "id": "TC-51",
+    "title": "TC-51 a server error is not reported as an expired link",
+    "file": "tests/defects/defects.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 1797
+   },
+   {
+    "id": "TC-52",
+    "title": "TC-52 map pins still open after the map was dragged",
+    "file": "tests/defects/defects.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 7613
+   },
+   {
+    "id": "TC-52",
+    "title": "TC-52 map pins still open after the map was dragged",
+    "file": "tests/defects/defects.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 6408
+   },
+   {
+    "id": "TC-53",
+    "title": "TC-53 an expense without an exchange rate is not counted 1:1",
+    "file": "tests/defects/defects.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 5195
+   },
+   {
+    "id": "TC-53",
+    "title": "TC-53 an expense without an exchange rate is not counted 1:1",
+    "file": "tests/defects/defects.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 4597
+   },
+   {
+    "id": "TC-54",
+    "title": "TC-54 a place cannot be saved outside the world",
+    "file": "tests/defects/found-by-us.spec.ts",
+    "browser": "chrome",
+    "outcome": "bug",
+    "ms": 7307
+   },
+   {
+    "id": "TC-54",
+    "title": "TC-54 a place cannot be saved outside the world",
+    "file": "tests/defects/found-by-us.spec.ts",
+    "browser": "webkit",
+    "outcome": "bug",
+    "ms": 6445
+   },
+   {
+    "id": "TC-55",
+    "title": "TC-55 a tick box tells screen readers what it is for",
+    "file": "tests/defects/found-by-us.spec.ts",
+    "browser": "chrome",
+    "outcome": "bug",
+    "ms": 13238
+   },
+   {
+    "id": "TC-55",
+    "title": "TC-55 a tick box tells screen readers what it is for",
+    "file": "tests/defects/found-by-us.spec.ts",
+    "browser": "webkit",
+    "outcome": "bug",
+    "ms": 13552
+   },
+   {
+    "id": "TC-56",
+    "title": "TC-56 a trip cannot use a currency that does not exist",
+    "file": "tests/defects/found-by-us.spec.ts",
+    "browser": "chrome",
+    "outcome": "bug",
+    "ms": 311
+   },
+   {
+    "id": "TC-56",
+    "title": "TC-56 a trip cannot use a currency that does not exist",
+    "file": "tests/defects/found-by-us.spec.ts",
+    "browser": "webkit",
+    "outcome": "bug",
+    "ms": 427
+   },
+   {
+    "id": "TC-57",
+    "title": "TC-57 add a task",
+    "file": "tests/manual/todo.spec.ts",
+    "browser": "chrome",
+    "outcome": "todo",
+    "ms": 0
+   },
+   {
+    "id": "TC-57",
+    "title": "TC-57 add a task",
+    "file": "tests/manual/todo.spec.ts",
+    "browser": "webkit",
+    "outcome": "todo",
+    "ms": 0
+   },
+   {
+    "id": "TC-58",
+    "title": "TC-58 complete a task",
+    "file": "tests/manual/todo.spec.ts",
+    "browser": "chrome",
+    "outcome": "todo",
+    "ms": 0
+   },
+   {
+    "id": "TC-58",
+    "title": "TC-58 complete a task",
+    "file": "tests/manual/todo.spec.ts",
+    "browser": "webkit",
+    "outcome": "todo",
+    "ms": 0
+   },
+   {
+    "id": "TC-41",
+    "title": "TC-41 the dashboard with no trips",
+    "file": "tests/mocking/network.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 822
+   },
+   {
+    "id": "TC-41",
+    "title": "TC-41 the dashboard with no trips",
+    "file": "tests/mocking/network.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 1808
+   },
+   {
+    "id": "TC-42",
+    "title": "TC-42 a server error shows a message and a retry",
+    "file": "tests/mocking/network.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 1363
+   },
+   {
+    "id": "TC-42",
+    "title": "TC-42 a server error shows a message and a retry",
+    "file": "tests/mocking/network.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 2559
+   },
+   {
+    "id": "TC-43",
+    "title": "TC-43 a changed answer: one real response, edited on the way",
+    "file": "tests/mocking/network.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 1459
+   },
+   {
+    "id": "TC-43",
+    "title": "TC-43 a changed answer: one real response, edited on the way",
+    "file": "tests/mocking/network.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 1903
+   },
+   {
+    "id": "TC-44",
+    "title": "TC-44 a slow server does not lose the expense",
+    "file": "tests/mocking/network.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 8506
+   },
+   {
+    "id": "TC-44",
+    "title": "TC-44 a slow server does not lose the expense",
+    "file": "tests/mocking/network.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 8851
+   },
+   {
+    "id": "",
+    "title": "seed",
+    "file": "tests/seed.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 3671
+   },
+   {
+    "id": "",
+    "title": "seed",
+    "file": "tests/seed.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 4928
+   },
+   {
+    "id": "TC-04",
+    "title": "TC-04 logging out ends the session",
+    "file": "tests/ui/auth.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 2591
+   },
+   {
+    "id": "TC-04",
+    "title": "TC-04 logging out ends the session",
+    "file": "tests/ui/auth.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 3830
+   },
+   {
+    "id": "TC-01",
+    "title": "TC-01 valid login opens the dashboard",
+    "file": "tests/ui/auth.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 5917
+   },
+   {
+    "id": "TC-01",
+    "title": "TC-01 valid login opens the dashboard",
+    "file": "tests/ui/auth.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 6807
+   },
+   {
+    "id": "TC-02",
+    "title": "TC-02 login is refused: wrong password",
+    "file": "tests/ui/auth.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 3201
+   },
+   {
+    "id": "TC-02",
+    "title": "TC-02 login is refused: wrong password",
+    "file": "tests/ui/auth.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 3518
+   },
+   {
+    "id": "TC-02",
+    "title": "TC-02 login is refused: unknown email",
+    "file": "tests/ui/auth.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 3068
+   },
+   {
+    "id": "TC-02",
+    "title": "TC-02 login is refused: unknown email",
+    "file": "tests/ui/auth.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 3858
+   },
+   {
+    "id": "TC-02",
+    "title": "TC-02 login is refused: SQL injection text",
+    "file": "tests/ui/auth.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 3109
+   },
+   {
+    "id": "TC-02",
+    "title": "TC-02 login is refused: SQL injection text",
+    "file": "tests/ui/auth.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 3505
+   },
+   {
+    "id": "TC-03",
+    "title": "TC-03 a protected page sends visitors to login and back",
+    "file": "tests/ui/auth.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 6513
+   },
+   {
+    "id": "TC-03",
+    "title": "TC-03 a protected page sends visitors to login and back",
+    "file": "tests/ui/auth.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 6620
+   },
+   {
+    "id": "TC-05",
+    "title": "TC-05 the admin page is closed to normal users",
+    "file": "tests/ui/auth.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 1709
+   },
+   {
+    "id": "TC-05",
+    "title": "TC-05 the admin page is closed to normal users",
+    "file": "tests/ui/auth.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 2063
+   },
+   {
+    "id": "TC-21",
+    "title": "TC-21 add an expense through the form",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 8256
+   },
+   {
+    "id": "TC-21",
+    "title": "TC-21 add an expense through the form",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 7309
+   },
+   {
+    "id": "TC-22",
+    "title": "TC-22 the form cannot be saved until it is filled in",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 7694
+   },
+   {
+    "id": "TC-22",
+    "title": "TC-22 the form cannot be saved until it is filled in",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 6390
+   },
+   {
+    "id": "TC-23",
+    "title": "TC-23 100.00 EUR is shown as $115.51",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 5080
+   },
+   {
+    "id": "TC-23",
+    "title": "TC-23 100.00 EUR is shown as $115.51",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 4752
+   },
+   {
+    "id": "TC-23",
+    "title": "TC-23 85.00 GBP is shown as $115.51",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 4276
+   },
+   {
+    "id": "TC-23",
+    "title": "TC-23 85.00 GBP is shown as $115.51",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 4273
+   },
+   {
+    "id": "TC-23",
+    "title": "TC-23 16000 JPY is shown as $115.51",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 4386
+   },
+   {
+    "id": "TC-23",
+    "title": "TC-23 16000 JPY is shown as $115.51",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 4519
+   },
+   {
+    "id": "TC-23",
+    "title": "TC-23 64000 PKR is shown as $231.02",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 4219
+   },
+   {
+    "id": "TC-23",
+    "title": "TC-23 64000 PKR is shown as $231.02",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 4645
+   },
+   {
+    "id": "TC-23",
+    "title": "TC-23 250.00 USD is shown as $250.00",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 3955
+   },
+   {
+    "id": "TC-23",
+    "title": "TC-23 250.00 USD is shown as $250.00",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 4301
+   },
+   {
+    "id": "TC-24",
+    "title": "TC-24 search narrows the list",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 4744
+   },
+   {
+    "id": "TC-24",
+    "title": "TC-24 search narrows the list",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 5151
+   },
+   {
+    "id": "TC-25",
+    "title": "TC-25 export the expenses as CSV",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 5405
+   },
+   {
+    "id": "TC-25",
+    "title": "TC-25 export the expenses as CSV",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 4512
+   },
+   {
+    "id": "TC-26",
+    "title": "TC-26 upload a file",
+    "file": "tests/ui/files-sharing.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 5043
+   },
+   {
+    "id": "TC-26",
+    "title": "TC-26 upload a file",
+    "file": "tests/ui/files-sharing.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 6123
+   },
+   {
+    "id": "TC-27",
+    "title": "TC-27 a downloaded file has the same content",
+    "file": "tests/ui/files-sharing.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 4483
+   },
+   {
+    "id": "TC-27",
+    "title": "TC-27 a downloaded file has the same content",
+    "file": "tests/ui/files-sharing.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 4920
+   },
+   {
+    "id": "TC-28",
+    "title": "TC-28 a visitor can open a share link without an account",
+    "file": "tests/ui/files-sharing.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 5568
+   },
+   {
+    "id": "TC-28",
+    "title": "TC-28 a visitor can open a share link without an account",
+    "file": "tests/ui/files-sharing.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 6383
+   },
+   {
+    "id": "TC-29",
+    "title": "TC-29 a deleted share link stops working",
+    "file": "tests/ui/files-sharing.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 1577
+   },
+   {
+    "id": "TC-29",
+    "title": "TC-29 a deleted share link stops working",
+    "file": "tests/ui/files-sharing.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 1694
+   },
+   {
+    "id": "TC-33",
+    "title": "TC-33 role, CSS and XPath find the same elements",
+    "file": "tests/ui/locators.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 981
+   },
+   {
+    "id": "TC-33",
+    "title": "TC-33 role, CSS and XPath find the same elements",
+    "file": "tests/ui/locators.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 2255
+   },
+   {
+    "id": "TC-17",
+    "title": "TC-17 add an item with the keyboard",
+    "file": "tests/ui/packing.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 5525
+   },
+   {
+    "id": "TC-17",
+    "title": "TC-17 add an item with the keyboard",
+    "file": "tests/ui/packing.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 6197
+   },
+   {
+    "id": "TC-18",
+    "title": "TC-18 ticking items moves the progress",
+    "file": "tests/ui/packing.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 5170
+   },
+   {
+    "id": "TC-18",
+    "title": "TC-18 ticking items moves the progress",
+    "file": "tests/ui/packing.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 5728
+   },
+   {
+    "id": "TC-19",
+    "title": "TC-19 the Open and Done filters split the list",
+    "file": "tests/ui/packing.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 5799
+   },
+   {
+    "id": "TC-19",
+    "title": "TC-19 the Open and Done filters split the list",
+    "file": "tests/ui/packing.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 6894
+   },
+   {
+    "id": "TC-20",
+    "title": "TC-20 delete an item",
+    "file": "tests/ui/packing.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 4709
+   },
+   {
+    "id": "TC-20",
+    "title": "TC-20 delete an item",
+    "file": "tests/ui/packing.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 6201
+   },
+   {
+    "id": "TC-13",
+    "title": "TC-13 add a place with coordinates",
+    "file": "tests/ui/planner.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 6042
+   },
+   {
+    "id": "TC-13",
+    "title": "TC-13 add a place with coordinates",
+    "file": "tests/ui/planner.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 7335
+   },
+   {
+    "id": "TC-14",
+    "title": "TC-14 searching filters the place list",
+    "file": "tests/ui/planner.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 4121
+   },
+   {
+    "id": "TC-14",
+    "title": "TC-14 searching filters the place list",
+    "file": "tests/ui/planner.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 4863
+   },
+   {
+    "id": "TC-15",
+    "title": "TC-15 drag a place onto a day",
+    "file": "tests/ui/planner.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 4229
+   },
+   {
+    "id": "TC-15",
+    "title": "TC-15 drag a place onto a day",
+    "file": "tests/ui/planner.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 5434
+   },
+   {
+    "id": "TC-16",
+    "title": "TC-16 clicking a pin opens the place",
+    "file": "tests/ui/planner.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 3746
+   },
+   {
+    "id": "TC-16",
+    "title": "TC-16 clicking a pin opens the place",
+    "file": "tests/ui/planner.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 4209
+   },
+   {
+    "id": "TC-30",
+    "title": "TC-30 dark mode is remembered after a reload",
+    "file": "tests/ui/settings-admin.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 2573
+   },
+   {
+    "id": "TC-30",
+    "title": "TC-30 dark mode is remembered after a reload",
+    "file": "tests/ui/settings-admin.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 3322
+   },
+   {
+    "id": "TC-31",
+    "title": "TC-31 the language can be changed",
+    "file": "tests/ui/settings-admin.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 2128
+   },
+   {
+    "id": "TC-31",
+    "title": "TC-31 the language can be changed",
+    "file": "tests/ui/settings-admin.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 2869
+   },
+   {
+    "id": "TC-32",
+    "title": "TC-32 the user list shows each account and its role",
+    "file": "tests/ui/settings-admin.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 1738
+   },
+   {
+    "id": "TC-32",
+    "title": "TC-32 the user list shows each account and its role",
+    "file": "tests/ui/settings-admin.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 2132
+   },
+   {
+    "id": "TC-06",
+    "title": "TC-06 create a trip",
+    "file": "tests/ui/trips.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 4285
+   },
+   {
+    "id": "TC-06",
+    "title": "TC-06 create a trip",
+    "file": "tests/ui/trips.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 4491
+   },
+   {
+    "id": "TC-07",
+    "title": "TC-07 a trip needs a title",
+    "file": "tests/ui/trips.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 3006
+   },
+   {
+    "id": "TC-07",
+    "title": "TC-07 a trip needs a title",
+    "file": "tests/ui/trips.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 4390
+   },
+   {
+    "id": "TC-08",
+    "title": "TC-08 rename a trip",
+    "file": "tests/ui/trips.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 3986
+   },
+   {
+    "id": "TC-08",
+    "title": "TC-08 rename a trip",
+    "file": "tests/ui/trips.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 6277
+   },
+   {
+    "id": "TC-09",
+    "title": "TC-09 delete asks first, then removes the trip",
+    "file": "tests/ui/trips.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 6694
+   },
+   {
+    "id": "TC-09",
+    "title": "TC-09 delete asks first, then removes the trip",
+    "file": "tests/ui/trips.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 8338
+   },
+   {
+    "id": "TC-10",
+    "title": "TC-10 an archived trip moves to the Archived filter",
+    "file": "tests/ui/trips.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 3318
+   },
+   {
+    "id": "TC-10",
+    "title": "TC-10 an archived trip moves to the Archived filter",
+    "file": "tests/ui/trips.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 5979
+   },
+   {
+    "id": "TC-11",
+    "title": "TC-11 open a trip, then back, forward and reload",
+    "file": "tests/ui/trips.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 6501
+   },
+   {
+    "id": "TC-11",
+    "title": "TC-11 open a trip, then back, forward and reload",
+    "file": "tests/ui/trips.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 9439
+   },
+   {
+    "id": "TC-12",
+    "title": "TC-12 the top bar reaches the main pages",
+    "file": "tests/ui/trips.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 4585
+   },
+   {
+    "id": "TC-12",
+    "title": "TC-12 the top bar reaches the main pages",
+    "file": "tests/ui/trips.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 7218
+   },
+   {
+    "id": "TC-34",
+    "title": "TC-34 trip life cycle: POST, GET, PUT, DELETE",
+    "file": "tests/api/api.spec.ts",
+    "browser": "api",
+    "outcome": "passed",
+    "ms": 362
+   },
+   {
+    "id": "TC-35",
+    "title": "TC-35 expense life cycle: POST, GET, PUT, DELETE",
+    "file": "tests/api/api.spec.ts",
+    "browser": "api",
+    "outcome": "passed",
+    "ms": 501
+   },
+   {
+    "id": "TC-36",
+    "title": "TC-36 PATCH stars a file and stars it off again",
+    "file": "tests/api/api.spec.ts",
+    "browser": "api",
+    "outcome": "passed",
+    "ms": 147
+   },
+   {
+    "id": "TC-37",
+    "title": "TC-37 requests without a session get 401",
+    "file": "tests/api/api.spec.ts",
+    "browser": "api",
+    "outcome": "passed",
+    "ms": 91
+   },
+   {
+    "id": "TC-38",
+    "title": "TC-38 one user cannot read, change or delete another user's trip",
+    "file": "tests/api/api.spec.ts",
+    "browser": "api",
+    "outcome": "passed",
+    "ms": 135
+   },
+   {
+    "id": "TC-39",
+    "title": "TC-39 a trip without a title gets 400",
+    "file": "tests/api/api.spec.ts",
+    "browser": "api",
+    "outcome": "passed",
+    "ms": 98
+   },
+   {
+    "id": "TC-40",
+    "title": "TC-40 the 11th login attempt in a row is blocked",
+    "file": "tests/api/api.spec.ts",
+    "browser": "api",
+    "outcome": "passed",
+    "ms": 4080
+   },
+   {
+    "id": "TC-45",
+    "title": "TC-45 login page",
+    "file": "tests/visual/visual.spec.ts",
+    "browser": "visual",
+    "outcome": "passed",
+    "ms": 2017
+   },
+   {
+    "id": "TC-46",
+    "title": "TC-46 dashboard, light and dark",
+    "file": "tests/visual/visual.spec.ts",
+    "browser": "visual",
+    "outcome": "passed",
+    "ms": 2913
+   },
+   {
+    "id": "TC-47",
+    "title": "TC-47 costs page",
+    "file": "tests/visual/visual.spec.ts",
+    "browser": "visual",
+    "outcome": "passed",
+    "ms": 4171
+   },
+   {
+    "id": "TC-48",
+    "title": "TC-48 the dashboard fits the screen: small phone",
+    "file": "tests/responsive/responsive.spec.ts",
+    "browser": "responsive",
+    "outcome": "passed",
+    "ms": 1502
+   },
+   {
+    "id": "TC-48",
+    "title": "TC-48 the dashboard fits the screen: phone",
+    "file": "tests/responsive/responsive.spec.ts",
+    "browser": "responsive",
+    "outcome": "passed",
+    "ms": 1298
+   },
+   {
+    "id": "TC-48",
+    "title": "TC-48 the dashboard fits the screen: tablet",
+    "file": "tests/responsive/responsive.spec.ts",
+    "browser": "responsive",
+    "outcome": "passed",
+    "ms": 1128
+   },
+   {
+    "id": "TC-48",
+    "title": "TC-48 the dashboard fits the screen: desktop",
+    "file": "tests/responsive/responsive.spec.ts",
+    "browser": "responsive",
+    "outcome": "passed",
+    "ms": 876
+   },
+   {
+    "id": "TC-49",
+    "title": "TC-49 a trip has its menu at the bottom of the screen",
+    "file": "tests/responsive/responsive.spec.ts",
+    "browser": "responsive",
+    "outcome": "passed",
+    "ms": 3404
+   }
+  ]
+ }
+}

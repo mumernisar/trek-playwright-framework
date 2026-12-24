@@ -13,7 +13,7 @@ test.describe('Defects found by us', { tag: ['@defect', '@regression'] }, () => 
     const answer = page.waitForResponse(r => /\/places$/.test(r.url()) && r.request().method() === 'POST', { timeout: 3000 }).catch(() => null)
     await planner.savePlace.click()
     const status = (await answer)?.status() // undefined when the form blocks it, which would also be right
-    await evidence(page, 'DEF-05', planner.place('Nowhere'))
+    await evidence(page, 'DEF-05', planner.place('Nowhere'), true)
     openBug('DEF-05')
     expect(status).not.toBe(201)
   })
@@ -22,7 +22,7 @@ test.describe('Defects found by us', { tag: ['@defect', '@regression'] }, () => 
     await api.addPackingItem(trip.id, { name: 'Passport' })
     await packing.goto(trip.id)
     await expect(packing.tickBox('Passport')).toBeVisible()
-    await evidence(page, 'DEF-06', packing.tickBox('Passport'))
+    await evidence(page, 'DEF-06', packing.tickBox('Passport'), true)
     openBug('DEF-06')
     await expect(packing.tickBox('Passport')).toHaveAccessibleName(/.+/)
   })
