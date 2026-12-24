@@ -9,3 +9,5 @@ results/
 ~$*
 .ai-raw/
 .playwright-mcp/
+docs/demo/*.webm
+site/

@@ -8,5 +8,25 @@
     "@playwright/test": "^1.66.1",
     "@types/node": "^26.6.12",
     "typescript": "^7.1.2"
+  },
+  "scripts": {
+    "app:up": "docker compose up -d --wait",
+    "app:down": "docker compose down",
+    "app:reset": "docker compose down && docker compose up -d --wait",
+    "test": "TREK=new playwright test",
+    "test:old": "TREK=old playwright test",
+    "test:new": "TREK=new playwright test",
+    "test:all": "npm run test:old; npm run test:new; npm run dashboard",
+    "test:smoke": "TREK=new playwright test --project=chrome --project=api --grep @smoke",
+    "test:manual": "TREK=new playwright test --project=chrome tests/manual",
+    "test:ui": "TREK=new playwright test --ui",
+    "bug:old": "TREK=old SHOW_BUGS=1 SLOW=400 playwright test --project=chrome --headed --workers=1 -g 'TC-50'",
+    "bug:new": "TREK=new SHOW_BUGS=1 SLOW=400 playwright test --project=chrome --headed --workers=1 -g 'TC-50'",
+    "demo": "TREK=new DEMO=1 LIVE_MAP=1 playwright test --project=demo --headed --workers=1",
+    "codegen": "playwright codegen --channel=chrome --load-storage=.auth/new-admin.json --output=tests/codegen/raw-recording.ts http://localhost:3003/dashboard",
+    "report:old": "playwright show-report playwright-report/old",
+    "report:new": "playwright show-report playwright-report/new",
+    "dashboard": "node scripts/dashboard.mjs",
+    "typecheck": "tsc --noEmit"
   }
 }

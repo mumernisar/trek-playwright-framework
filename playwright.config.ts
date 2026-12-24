@@ -3,7 +3,7 @@ import { ADMIN_STATE, BASE_URL, TARGET, VERSION } from './src/env'
 
 const evidence = process.env.EVIDENCE === '1' // record everything, not only failures
 const signedIn = { storageState: ADMIN_STATE }
-const everyBrowser = /tests\/((ui|mocking|manual|ai-generated|defects)\/.*|seed)\.spec\.ts/
+const everyBrowser = /tests\/((ui|mocking|manual|ai-generated|defects|codegen)\/.*|seed)\.spec\.ts/
 
 export default defineConfig({
   testDir: './tests',
@@ -26,6 +26,7 @@ export default defineConfig({
     locale: 'en-US',
     timezoneId: 'UTC',
     actionTimeout: 10_000,
+    launchOptions: { slowMo: Number(process.env.SLOW ?? 0) },
     serviceWorkers: 'block', // TREK's offline cache would answer requests before our mocks do
     screenshot: evidence ? 'on' : 'only-on-failure',
     trace: evidence ? 'on' : 'retain-on-failure',
@@ -45,6 +46,9 @@ export default defineConfig({
     // Chromium's version is fixed by package.json. Chrome updates itself, which would change the screenshots.
     { name: 'visual', testMatch: /tests\/visual\/.*\.spec\.ts/, dependencies: ['setup'], use: { ...devices['Desktop Chrome'], ...signedIn } },
     { name: 'responsive', testMatch: /tests\/responsive\/.*\.spec\.ts/, dependencies: ['setup'], use: { ...devices['Desktop Chrome'], ...signedIn } },
+    ...(process.env.DEMO
+      ? [{ name: 'demo', testMatch: /tests\/demo\/.*\.spec\.ts/, dependencies: ['setup'], timeout: 240_000, use: { ...devices['Desktop Chrome'], channel: 'chrome', ...signedIn, video: 'off' as const, trace: 'off' as const, launchOptions: { slowMo: 250 } } }]
+      : []),
     // Firefox runs in GitHub Actions only.
     ...(process.env.CI
       ? [{ name: 'firefox', testMatch: everyBrowser, dependencies: ['setup'], use: { ...devices['Desktop Firefox'], ...signedIn } }]
