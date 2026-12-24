@@ -1,0 +1,6 @@
+name,amount,currency,rate_per_eur,shown_in_usd
+Hotel in Karimabad,100.00,EUR,1,$115.51
+Museum tickets,85.00,GBP,0.85,$115.51
+Bullet train,16000,JPY,160,$115.51
+Jeep to Khunjerab,64000,PKR,320,$231.02
+Travel insurance,250.00,USD,1.1551,$250.00

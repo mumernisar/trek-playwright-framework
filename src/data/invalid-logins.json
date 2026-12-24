@@ -1,0 +1,5 @@
+[
+  { "case": "wrong password", "email": "admin@trek.test", "password": "not-the-password" },
+  { "case": "unknown email", "email": "nobody@trek.test", "password": "Admin-Pass-2026!" },
+  { "case": "SQL injection text", "email": "admin@trek.test", "password": "' OR '1'='1" }
+]
