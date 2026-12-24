@@ -37,11 +37,17 @@ export default defineConfig({
   },
   projects: [
     { name: 'setup', testMatch: /auth\.setup\.ts/, use: { video: 'off', trace: 'off' } },
-    { name: 'chromium', testMatch: everyBrowser, dependencies: ['setup'], use: { ...devices['Desktop Chrome'], ...signedIn } },
-    { name: 'firefox', testMatch: everyBrowser, dependencies: ['setup'], use: { ...devices['Desktop Firefox'], ...signedIn } },
+    // The Google Chrome installed on the machine, not Playwright's own Chromium.
+    { name: 'chrome', testMatch: everyBrowser, dependencies: ['setup'], use: { ...devices['Desktop Chrome'], channel: 'chrome', ...signedIn } },
+    // Safari's engine.
     { name: 'webkit', testMatch: everyBrowser, dependencies: ['setup'], use: { ...devices['Desktop Safari'], ...signedIn } },
     { name: 'api', testMatch: /tests\/api\/.*\.spec\.ts/, dependencies: ['setup'], use: { video: 'off' } },
+    // Chromium's version is fixed by package.json. Chrome updates itself, which would change the screenshots.
     { name: 'visual', testMatch: /tests\/visual\/.*\.spec\.ts/, dependencies: ['setup'], use: { ...devices['Desktop Chrome'], ...signedIn } },
     { name: 'responsive', testMatch: /tests\/responsive\/.*\.spec\.ts/, dependencies: ['setup'], use: { ...devices['Desktop Chrome'], ...signedIn } },
+    // Firefox runs in GitHub Actions only.
+    ...(process.env.CI
+      ? [{ name: 'firefox', testMatch: everyBrowser, dependencies: ['setup'], use: { ...devices['Desktop Firefox'], ...signedIn } }]
+      : []),
   ],
 })
