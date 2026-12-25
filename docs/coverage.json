@@ -4,7 +4,7 @@
   ["Assertions", "tests/ui/settings-admin.spec.ts", "Visible, hidden, text, count, URL, value, enabled, soft, polling"],
   ["Auto-waiting and synchronization", "src/pages/CostsPage.ts", "waitForResponse in TC-21, waitForURL in TC-01"],
   ["Navigation", "tests/ui/trips.spec.ts", "TC-11, TC-12, TC-03"],
-  ["Hooks", "tests/ui/trips.spec.ts", "beforeEach and afterEach. Shared sign-in runs once in tests/setup"],
+  ["Hooks", "tests/ui/trips.spec.ts", "beforeEach and afterEach here, beforeAll and afterAll in tests/api/api.spec.ts. Shared sign-in runs once in tests/setup"],
   ["Groups and tags", "tests/api/api.spec.ts", "@smoke @regression @api @visual @defect @coded @ai"],
   ["Codegen", "tests/codegen/README.md", "TC-59, next to the raw recording"],
   ["Screenshots and video", "playwright.config.ts", "Kept on failure. Narrated tour in docs/demo"],
