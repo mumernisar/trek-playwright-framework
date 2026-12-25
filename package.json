@@ -18,7 +18,7 @@
     "test:new": "TREK=new playwright test",
     "test:all": "npm run test:old; npm run test:new; npm run dashboard",
     "test:smoke": "TREK=new playwright test --project=chrome --project=api --grep @smoke --reporter=list",
-    "test:manual": "TREK=new playwright test --project=chrome tests/manual --reporter=list",
+    "test:coded": "TREK=new playwright test --project=chrome tests/coded --reporter=list",
     "test:ui": "TREK=new playwright test --ui",
     "bug:old": "TREK=old SHOW_BUGS=1 SLOW=400 playwright test --project=chrome --headed --workers=1 -g 'TC-50' --reporter=list",
     "bug:new": "TREK=new SHOW_BUGS=1 SLOW=400 playwright test --project=chrome --headed --workers=1 -g 'TC-50' --reporter=list",

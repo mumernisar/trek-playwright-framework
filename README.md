@@ -38,7 +38,7 @@ This account exists only inside the containers, whose data is kept in memory.
 | `npm run app:reset` | Empty databases |
 
 Run one tag with `npm test -- --grep @smoke`. The tags are `@smoke`, `@regression`, `@api`, `@visual`, `@defect`,
-`@manual` and `@ai`.
+`@coded` and `@ai`.
 
 ## Layout
 

@@ -15,6 +15,7 @@ import { LoginPage } from '../pages/LoginPage'
 import { PackingListPage } from '../pages/PackingListPage'
 import { SettingsPage } from '../pages/SettingsPage'
 import { SharedTripPage } from '../pages/SharedTripPage'
+import { TodoPage } from '../pages/TodoPage'
 import { TripPlannerPage } from '../pages/TripPlannerPage'
 
 type TempUser = { username: string; email: string; password: string }
@@ -40,6 +41,7 @@ type Fixtures = {
   planner: TripPlannerPage
   costs: CostsPage
   packing: PackingListPage
+  todo: TodoPage
   files: FilesPage
   settings: SettingsPage
   admin: AdminPage
@@ -122,6 +124,7 @@ export const test = base.extend<Fixtures>({
   planner: async ({ page }, use) => use(new TripPlannerPage(page)),
   costs: async ({ page }, use) => use(new CostsPage(page)),
   packing: async ({ page }, use) => use(new PackingListPage(page)),
+  todo: async ({ page }, use) => use(new TodoPage(page)),
   files: async ({ page }, use) => use(new FilesPage(page)),
   settings: async ({ page }, use) => use(new SettingsPage(page)),
   admin: async ({ page }, use) => use(new AdminPage(page)),

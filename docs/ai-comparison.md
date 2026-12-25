@@ -1,21 +1,26 @@
-# Handwritten and AI-generated tests
+# Coded and agent-generated tests
 
-Same feature (the To-Do list), same starting point (`tests/seed.spec.ts`), same computer.
-AI numbers were measured on 24 December 2026. Fill in your own column from your notes: real numbers only.
+Same feature (the To-Do list), same computer. The Generator agent wrote AI-01 and AI-02 from the Planner's plan.
+TC-57 and TC-58 were coded directly, with a page object like the rest of the framework.
 
-| | AI: AI-01 and AI-02 | By hand: TC-57 and TC-58 |
+**Please note:** Claude Code helped to write TC-57 and TC-58 too. So this table compares two ways of working,
+an agent that explores and generates against code designed around a page object. It does not measure a person
+against an AI.
+
+| | Generated: AI-01 and AI-02 | Coded: TC-57 and TC-58 |
 |---|---|---|
-| Time to write | 302 s for all four AI tests, 117 agent turns (plus 29 s for the plan) | _to fill in_ |
-| Lines of code | 41 and 46 | _to fill in_ |
-| Assertions | 9 and 9 | _to fill in_ |
-| Locators by position (`nth`) | 3 | _to fill in_ |
-| Uses page objects | No | _to fill in_ |
-| Passed out of 10 repeats | 10 and 10 | _to fill in_ |
-| Edits needed before it passed | 0 | _to fill in_ |
-| New bugs found | 0 | _to fill in_ |
+| Time to write | 302 s for all four AI tests, 117 agent turns (plus 29 s for the plan) | not measured |
+| Lines of code | 41 and 46 | 21 for both, plus a 40-line page object |
+| Assertions | 9 and 9 | 3 and 2 |
+| Locators by position (`nth`) | 3 | 0 |
+| Uses page objects | No | Yes |
+| Passed out of 10 repeats | 10 and 10 | 10 and 10 |
+| Edits needed before it passed | 0 | 0 |
+| New bugs found | 0 | 0 |
 
-Count your own: `wc -l`, `grep -c "expect("` and `grep -c "nth("` on `tests/manual/todo.spec.ts`, then
-`npm run test:manual -- --repeat-each=10`.
+The generated tests check more: the disabled button, the date, and unticking a task. The coded tests are shorter and
+easier to repair, because every locator is in `src/pages/TodoPage.ts`. The best result is a mix: take the test ideas
+from the agent, then move the locators into a page object.
 
 ## What we saw in the AI tests
 
