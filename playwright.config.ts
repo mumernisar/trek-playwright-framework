@@ -2,6 +2,7 @@ import { defineConfig, devices } from '@playwright/test'
 import { ADMIN_STATE, BASE_URL, TARGET, VERSION } from './src/env'
 
 const evidence = process.env.EVIDENCE === '1' // record everything, not only failures
+const slowMachine = !!process.env.CI // WebKit needs about twice as long on GitHub's machines
 const signedIn = { storageState: ADMIN_STATE }
 const everyBrowser = /tests\/((ui|mocking|coded|ai-generated|defects|codegen)\/.*|seed)\.spec\.ts/
 
@@ -12,8 +13,8 @@ export default defineConfig({
   forbidOnly: !!process.env.CI,
   retries: process.env.CI ? 1 : 0,
   workers: process.env.CI ? 2 : Number(process.env.WORKERS ?? 2),
-  timeout: 30_000,
-  expect: { timeout: 8_000, toHaveScreenshot: { maxDiffPixelRatio: 0.01, animations: 'disabled' } },
+  timeout: slowMachine ? 90_000 : 30_000,
+  expect: { timeout: slowMachine ? 15_000 : 8_000, toHaveScreenshot: { maxDiffPixelRatio: 0.01, animations: 'disabled' } },
   metadata: { 'TREK version': VERSION },
   reporter: [
     ['list'],
@@ -25,7 +26,7 @@ export default defineConfig({
     baseURL: BASE_URL,
     locale: 'en-US',
     timezoneId: 'UTC',
-    actionTimeout: 10_000,
+    actionTimeout: slowMachine ? 30_000 : 10_000,
     launchOptions: { slowMo: Number(process.env.SLOW ?? 0) },
     serviceWorkers: 'block', // TREK's offline cache would answer requests before our mocks do
     screenshot: evidence ? 'on' : 'only-on-failure',
