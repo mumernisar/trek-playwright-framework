@@ -1,8 +1,8 @@
 {
  "old": {
   "version": "4.3.2",
-  "date": "2026-12-24T07:36:06.871Z",
-  "ms": 360016,
+  "date": "2026-12-25T10:24:48.106Z",
+  "ms": 347370,
   "tests": [
    {
     "id": "AI-01",
@@ -10,7 +10,7 @@
     "file": "tests/ai-generated/add-task.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 11841
+    "ms": 11169
    },
    {
     "id": "AI-01",
@@ -18,7 +18,7 @@
     "file": "tests/ai-generated/add-task.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 11970
+    "ms": 11949
    },
    {
     "id": "AI-02",
@@ -26,7 +26,7 @@
     "file": "tests/ai-generated/complete-task.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 15698
+    "ms": 14401
    },
    {
     "id": "AI-02",
@@ -34,7 +34,7 @@
     "file": "tests/ai-generated/complete-task.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 16157
+    "ms": 14716
    },
    {
     "id": "AI-04",
@@ -42,7 +42,7 @@
     "file": "tests/ai-generated/delete-task.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 12451
+    "ms": 12160
    },
    {
     "id": "AI-04",
@@ -50,7 +50,7 @@
     "file": "tests/ai-generated/delete-task.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 12783
+    "ms": 12734
    },
    {
     "id": "AI-03",
@@ -58,7 +58,7 @@
     "file": "tests/ai-generated/priority-sort.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 21829
+    "ms": 21299
    },
    {
     "id": "AI-03",
@@ -66,7 +66,39 @@
     "file": "tests/ai-generated/priority-sort.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 22471
+    "ms": 22505
+   },
+   {
+    "id": "TC-57",
+    "title": "TC-57 add a task",
+    "file": "tests/coded/todo.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 6664
+   },
+   {
+    "id": "TC-57",
+    "title": "TC-57 add a task",
+    "file": "tests/coded/todo.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 6579
+   },
+   {
+    "id": "TC-58",
+    "title": "TC-58 complete a task",
+    "file": "tests/coded/todo.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 8891
+   },
+   {
+    "id": "TC-58",
+    "title": "TC-58 complete a task",
+    "file": "tests/coded/todo.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 8809
    },
    {
     "id": "TC-59",
@@ -74,7 +106,7 @@
     "file": "tests/codegen/refactored.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 3305
+    "ms": 2565
    },
    {
     "id": "TC-59",
@@ -82,7 +114,7 @@
     "file": "tests/codegen/refactored.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 3743
+    "ms": 3474
    },
    {
     "id": "TC-50",
@@ -90,7 +122,7 @@
     "file": "tests/defects/defects.spec.ts",
     "browser": "chrome",
     "outcome": "bug",
-    "ms": 13336
+    "ms": 11969
    },
    {
     "id": "TC-50",
@@ -98,7 +130,7 @@
     "file": "tests/defects/defects.spec.ts",
     "browser": "webkit",
     "outcome": "bug",
-    "ms": 14059
+    "ms": 13564
    },
    {
     "id": "TC-51",
@@ -106,7 +138,7 @@
     "file": "tests/defects/defects.spec.ts",
     "browser": "chrome",
     "outcome": "bug",
-    "ms": 10003
+    "ms": 8851
    },
    {
     "id": "TC-51",
@@ -114,7 +146,7 @@
     "file": "tests/defects/defects.spec.ts",
     "browser": "webkit",
     "outcome": "bug",
-    "ms": 10379
+    "ms": 10198
    },
    {
     "id": "TC-52",
@@ -122,7 +154,7 @@
     "file": "tests/defects/defects.spec.ts",
     "browser": "chrome",
     "outcome": "bug",
-    "ms": 15391
+    "ms": 13793
    },
    {
     "id": "TC-52",
@@ -130,7 +162,7 @@
     "file": "tests/defects/defects.spec.ts",
     "browser": "webkit",
     "outcome": "bug",
-    "ms": 15336
+    "ms": 15357
    },
    {
     "id": "TC-53",
@@ -138,7 +170,7 @@
     "file": "tests/defects/defects.spec.ts",
     "browser": "chrome",
     "outcome": "bug",
-    "ms": 5240
+    "ms": 3338
    },
    {
     "id": "TC-53",
@@ -146,7 +178,7 @@
     "file": "tests/defects/defects.spec.ts",
     "browser": "webkit",
     "outcome": "bug",
-    "ms": 4945
+    "ms": 4894
    },
    {
     "id": "TC-54",
@@ -154,7 +186,7 @@
     "file": "tests/defects/found-by-us.spec.ts",
     "browser": "chrome",
     "outcome": "bug",
-    "ms": 7255
+    "ms": 5546
    },
    {
     "id": "TC-54",
@@ -162,7 +194,7 @@
     "file": "tests/defects/found-by-us.spec.ts",
     "browser": "webkit",
     "outcome": "bug",
-    "ms": 6322
+    "ms": 6096
    },
    {
     "id": "TC-55",
@@ -170,7 +202,7 @@
     "file": "tests/defects/found-by-us.spec.ts",
     "browser": "chrome",
     "outcome": "bug",
-    "ms": 13290
+    "ms": 11776
    },
    {
     "id": "TC-55",
@@ -178,7 +210,7 @@
     "file": "tests/defects/found-by-us.spec.ts",
     "browser": "webkit",
     "outcome": "bug",
-    "ms": 13363
+    "ms": 13348
    },
    {
     "id": "TC-56",
@@ -186,7 +218,7 @@
     "file": "tests/defects/found-by-us.spec.ts",
     "browser": "chrome",
     "outcome": "bug",
-    "ms": 281
+    "ms": 326
    },
    {
     "id": "TC-56",
@@ -194,39 +226,7 @@
     "file": "tests/defects/found-by-us.spec.ts",
     "browser": "webkit",
     "outcome": "bug",
-    "ms": 430
-   },
-   {
-    "id": "TC-57",
-    "title": "TC-57 add a task",
-    "file": "tests/manual/todo.spec.ts",
-    "browser": "chrome",
-    "outcome": "todo",
-    "ms": 0
-   },
-   {
-    "id": "TC-57",
-    "title": "TC-57 add a task",
-    "file": "tests/manual/todo.spec.ts",
-    "browser": "webkit",
-    "outcome": "todo",
-    "ms": 0
-   },
-   {
-    "id": "TC-58",
-    "title": "TC-58 complete a task",
-    "file": "tests/manual/todo.spec.ts",
-    "browser": "chrome",
-    "outcome": "todo",
-    "ms": 0
-   },
-   {
-    "id": "TC-58",
-    "title": "TC-58 complete a task",
-    "file": "tests/manual/todo.spec.ts",
-    "browser": "webkit",
-    "outcome": "todo",
-    "ms": 0
+    "ms": 509
    },
    {
     "id": "TC-41",
@@ -234,7 +234,7 @@
     "file": "tests/mocking/network.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 1420
+    "ms": 691
    },
    {
     "id": "TC-41",
@@ -242,7 +242,7 @@
     "file": "tests/mocking/network.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 1745
+    "ms": 1769
    },
    {
     "id": "TC-42",
@@ -250,7 +250,7 @@
     "file": "tests/mocking/network.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 1432
+    "ms": 1353
    },
    {
     "id": "TC-42",
@@ -258,7 +258,7 @@
     "file": "tests/mocking/network.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 2486
+    "ms": 2409
    },
    {
     "id": "TC-43",
@@ -266,7 +266,7 @@
     "file": "tests/mocking/network.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 728
+    "ms": 720
    },
    {
     "id": "TC-43",
@@ -274,7 +274,7 @@
     "file": "tests/mocking/network.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 1853
+    "ms": 1907
    },
    {
     "id": "TC-44",
@@ -282,7 +282,7 @@
     "file": "tests/mocking/network.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 8333
+    "ms": 7404
    },
    {
     "id": "TC-44",
@@ -290,7 +290,7 @@
     "file": "tests/mocking/network.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 8465
+    "ms": 8749
    },
    {
     "id": "",
@@ -298,7 +298,7 @@
     "file": "tests/seed.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 4250
+    "ms": 4038
    },
    {
     "id": "",
@@ -306,7 +306,7 @@
     "file": "tests/seed.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 4528
+    "ms": 4420
    },
    {
     "id": "TC-04",
@@ -314,7 +314,7 @@
     "file": "tests/ui/auth.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 2599
+    "ms": 2026
    },
    {
     "id": "TC-04",
@@ -322,7 +322,7 @@
     "file": "tests/ui/auth.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 3627
+    "ms": 3687
    },
    {
     "id": "TC-01",
@@ -330,7 +330,7 @@
     "file": "tests/ui/auth.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 5880
+    "ms": 5587
    },
    {
     "id": "TC-01",
@@ -338,7 +338,7 @@
     "file": "tests/ui/auth.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 6287
+    "ms": 6256
    },
    {
     "id": "TC-02",
@@ -346,7 +346,7 @@
     "file": "tests/ui/auth.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 3032
+    "ms": 2751
    },
    {
     "id": "TC-02",
@@ -354,7 +354,7 @@
     "file": "tests/ui/auth.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 3455
+    "ms": 3598
    },
    {
     "id": "TC-02",
@@ -362,7 +362,7 @@
     "file": "tests/ui/auth.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 3335
+    "ms": 3045
    },
    {
     "id": "TC-02",
@@ -370,7 +370,7 @@
     "file": "tests/ui/auth.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 3203
+    "ms": 3288
    },
    {
     "id": "TC-02",
@@ -378,7 +378,7 @@
     "file": "tests/ui/auth.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 3144
+    "ms": 3048
    },
    {
     "id": "TC-02",
@@ -386,7 +386,7 @@
     "file": "tests/ui/auth.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 3364
+    "ms": 3231
    },
    {
     "id": "TC-03",
@@ -394,7 +394,7 @@
     "file": "tests/ui/auth.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 6483
+    "ms": 6685
    },
    {
     "id": "TC-03",
@@ -402,7 +402,7 @@
     "file": "tests/ui/auth.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 6384
+    "ms": 6244
    },
    {
     "id": "TC-05",
@@ -410,7 +410,7 @@
     "file": "tests/ui/auth.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 1377
+    "ms": 1224
    },
    {
     "id": "TC-05",
@@ -418,7 +418,7 @@
     "file": "tests/ui/auth.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 1798
+    "ms": 1862
    },
    {
     "id": "TC-21",
@@ -426,7 +426,7 @@
     "file": "tests/ui/costs.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 7215
+    "ms": 6900
    },
    {
     "id": "TC-21",
@@ -434,7 +434,7 @@
     "file": "tests/ui/costs.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 7809
+    "ms": 8105
    },
    {
     "id": "TC-22",
@@ -442,7 +442,7 @@
     "file": "tests/ui/costs.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 5949
+    "ms": 5373
    },
    {
     "id": "TC-22",
@@ -450,7 +450,7 @@
     "file": "tests/ui/costs.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 5746
+    "ms": 6288
    },
    {
     "id": "TC-23",
@@ -458,7 +458,7 @@
     "file": "tests/ui/costs.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 3539
+    "ms": 3913
    },
    {
     "id": "TC-23",
@@ -466,7 +466,7 @@
     "file": "tests/ui/costs.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 4171
+    "ms": 4726
    },
    {
     "id": "TC-23",
@@ -474,7 +474,7 @@
     "file": "tests/ui/costs.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 3961
+    "ms": 3494
    },
    {
     "id": "TC-23",
@@ -482,303 +482,303 @@
     "file": "tests/ui/costs.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 4126
+    "ms": 4527
    },
    {
     "id": "TC-23",
     "title": "TC-23 16000 JPY is shown as $115.51",
     "file": "tests/ui/costs.spec.ts",
     "browser": "chrome",
-    "outcome": "passed",
-    "ms": 3540
-   },
-   {
-    "id": "TC-23",
-    "title": "TC-23 16000 JPY is shown as $115.51",
-    "file": "tests/ui/costs.spec.ts",
-    "browser": "webkit",
-    "outcome": "passed",
-    "ms": 4117
-   },
-   {
-    "id": "TC-23",
-    "title": "TC-23 64000 PKR is shown as $231.02",
-    "file": "tests/ui/costs.spec.ts",
-    "browser": "chrome",
-    "outcome": "passed",
-    "ms": 3942
-   },
-   {
-    "id": "TC-23",
-    "title": "TC-23 64000 PKR is shown as $231.02",
-    "file": "tests/ui/costs.spec.ts",
-    "browser": "webkit",
-    "outcome": "passed",
-    "ms": 4918
-   },
-   {
-    "id": "TC-23",
-    "title": "TC-23 250.00 USD is shown as $250.00",
-    "file": "tests/ui/costs.spec.ts",
-    "browser": "chrome",
-    "outcome": "passed",
-    "ms": 3963
-   },
-   {
-    "id": "TC-23",
-    "title": "TC-23 250.00 USD is shown as $250.00",
-    "file": "tests/ui/costs.spec.ts",
-    "browser": "webkit",
-    "outcome": "passed",
-    "ms": 4273
-   },
-   {
-    "id": "TC-24",
-    "title": "TC-24 search narrows the list",
-    "file": "tests/ui/costs.spec.ts",
-    "browser": "chrome",
-    "outcome": "passed",
-    "ms": 4974
-   },
-   {
-    "id": "TC-24",
-    "title": "TC-24 search narrows the list",
-    "file": "tests/ui/costs.spec.ts",
-    "browser": "webkit",
-    "outcome": "passed",
-    "ms": 4898
-   },
-   {
-    "id": "TC-25",
-    "title": "TC-25 export the expenses as CSV",
-    "file": "tests/ui/costs.spec.ts",
-    "browser": "chrome",
-    "outcome": "passed",
-    "ms": 4560
-   },
-   {
-    "id": "TC-25",
-    "title": "TC-25 export the expenses as CSV",
-    "file": "tests/ui/costs.spec.ts",
-    "browser": "webkit",
-    "outcome": "passed",
-    "ms": 4671
-   },
-   {
-    "id": "TC-26",
-    "title": "TC-26 upload a file",
-    "file": "tests/ui/files-sharing.spec.ts",
-    "browser": "chrome",
-    "outcome": "passed",
-    "ms": 5086
-   },
-   {
-    "id": "TC-26",
-    "title": "TC-26 upload a file",
-    "file": "tests/ui/files-sharing.spec.ts",
-    "browser": "webkit",
-    "outcome": "passed",
-    "ms": 5368
-   },
-   {
-    "id": "TC-27",
-    "title": "TC-27 a downloaded file has the same content",
-    "file": "tests/ui/files-sharing.spec.ts",
-    "browser": "chrome",
-    "outcome": "passed",
-    "ms": 4633
-   },
-   {
-    "id": "TC-27",
-    "title": "TC-27 a downloaded file has the same content",
-    "file": "tests/ui/files-sharing.spec.ts",
-    "browser": "webkit",
-    "outcome": "passed",
-    "ms": 4358
-   },
-   {
-    "id": "TC-28",
-    "title": "TC-28 a visitor can open a share link without an account",
-    "file": "tests/ui/files-sharing.spec.ts",
-    "browser": "chrome",
-    "outcome": "passed",
-    "ms": 5856
-   },
-   {
-    "id": "TC-28",
-    "title": "TC-28 a visitor can open a share link without an account",
-    "file": "tests/ui/files-sharing.spec.ts",
-    "browser": "webkit",
-    "outcome": "passed",
-    "ms": 6167
-   },
-   {
-    "id": "TC-29",
-    "title": "TC-29 a deleted share link stops working",
-    "file": "tests/ui/files-sharing.spec.ts",
-    "browser": "chrome",
-    "outcome": "passed",
-    "ms": 1119
-   },
-   {
-    "id": "TC-29",
-    "title": "TC-29 a deleted share link stops working",
-    "file": "tests/ui/files-sharing.spec.ts",
-    "browser": "webkit",
-    "outcome": "passed",
-    "ms": 1394
-   },
-   {
-    "id": "TC-33",
-    "title": "TC-33 role, CSS and XPath find the same elements",
-    "file": "tests/ui/locators.spec.ts",
-    "browser": "chrome",
-    "outcome": "passed",
-    "ms": 1767
-   },
-   {
-    "id": "TC-33",
-    "title": "TC-33 role, CSS and XPath find the same elements",
-    "file": "tests/ui/locators.spec.ts",
-    "browser": "webkit",
-    "outcome": "passed",
-    "ms": 2105
-   },
-   {
-    "id": "TC-17",
-    "title": "TC-17 add an item with the keyboard",
-    "file": "tests/ui/packing.spec.ts",
-    "browser": "chrome",
-    "outcome": "passed",
-    "ms": 5263
-   },
-   {
-    "id": "TC-17",
-    "title": "TC-17 add an item with the keyboard",
-    "file": "tests/ui/packing.spec.ts",
-    "browser": "webkit",
-    "outcome": "passed",
-    "ms": 6179
-   },
-   {
-    "id": "TC-18",
-    "title": "TC-18 ticking items moves the progress",
-    "file": "tests/ui/packing.spec.ts",
-    "browser": "chrome",
-    "outcome": "passed",
-    "ms": 4900
-   },
-   {
-    "id": "TC-18",
-    "title": "TC-18 ticking items moves the progress",
-    "file": "tests/ui/packing.spec.ts",
-    "browser": "webkit",
-    "outcome": "passed",
-    "ms": 5672
-   },
-   {
-    "id": "TC-19",
-    "title": "TC-19 the Open and Done filters split the list",
-    "file": "tests/ui/packing.spec.ts",
-    "browser": "chrome",
-    "outcome": "passed",
-    "ms": 5294
-   },
-   {
-    "id": "TC-19",
-    "title": "TC-19 the Open and Done filters split the list",
-    "file": "tests/ui/packing.spec.ts",
-    "browser": "webkit",
-    "outcome": "passed",
-    "ms": 6597
-   },
-   {
-    "id": "TC-20",
-    "title": "TC-20 delete an item",
-    "file": "tests/ui/packing.spec.ts",
-    "browser": "chrome",
-    "outcome": "passed",
-    "ms": 5255
-   },
-   {
-    "id": "TC-20",
-    "title": "TC-20 delete an item",
-    "file": "tests/ui/packing.spec.ts",
-    "browser": "webkit",
-    "outcome": "passed",
-    "ms": 5779
-   },
-   {
-    "id": "TC-13",
-    "title": "TC-13 add a place with coordinates",
-    "file": "tests/ui/planner.spec.ts",
-    "browser": "chrome",
-    "outcome": "passed",
-    "ms": 6260
-   },
-   {
-    "id": "TC-13",
-    "title": "TC-13 add a place with coordinates",
-    "file": "tests/ui/planner.spec.ts",
-    "browser": "webkit",
-    "outcome": "passed",
-    "ms": 6588
-   },
-   {
-    "id": "TC-14",
-    "title": "TC-14 searching filters the place list",
-    "file": "tests/ui/planner.spec.ts",
-    "browser": "chrome",
-    "outcome": "passed",
-    "ms": 4171
-   },
-   {
-    "id": "TC-14",
-    "title": "TC-14 searching filters the place list",
-    "file": "tests/ui/planner.spec.ts",
-    "browser": "webkit",
-    "outcome": "passed",
-    "ms": 4638
-   },
-   {
-    "id": "TC-15",
-    "title": "TC-15 drag a place onto a day",
-    "file": "tests/ui/planner.spec.ts",
-    "browser": "chrome",
-    "outcome": "passed",
-    "ms": 3953
-   },
-   {
-    "id": "TC-15",
-    "title": "TC-15 drag a place onto a day",
-    "file": "tests/ui/planner.spec.ts",
-    "browser": "webkit",
-    "outcome": "passed",
-    "ms": 5271
-   },
-   {
-    "id": "TC-16",
-    "title": "TC-16 clicking a pin opens the place",
-    "file": "tests/ui/planner.spec.ts",
-    "browser": "chrome",
-    "outcome": "passed",
-    "ms": 3309
-   },
-   {
-    "id": "TC-16",
-    "title": "TC-16 clicking a pin opens the place",
-    "file": "tests/ui/planner.spec.ts",
-    "browser": "webkit",
     "outcome": "passed",
     "ms": 4176
    },
    {
+    "id": "TC-23",
+    "title": "TC-23 16000 JPY is shown as $115.51",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 4036
+   },
+   {
+    "id": "TC-23",
+    "title": "TC-23 64000 PKR is shown as $231.02",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 3835
+   },
+   {
+    "id": "TC-23",
+    "title": "TC-23 64000 PKR is shown as $231.02",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 3913
+   },
+   {
+    "id": "TC-23",
+    "title": "TC-23 250.00 USD is shown as $250.00",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 3391
+   },
+   {
+    "id": "TC-23",
+    "title": "TC-23 250.00 USD is shown as $250.00",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 4146
+   },
+   {
+    "id": "TC-24",
+    "title": "TC-24 search narrows the list",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 3870
+   },
+   {
+    "id": "TC-24",
+    "title": "TC-24 search narrows the list",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 4959
+   },
+   {
+    "id": "TC-25",
+    "title": "TC-25 export the expenses as CSV",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 4561
+   },
+   {
+    "id": "TC-25",
+    "title": "TC-25 export the expenses as CSV",
+    "file": "tests/ui/costs.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 4553
+   },
+   {
+    "id": "TC-26",
+    "title": "TC-26 upload a file",
+    "file": "tests/ui/files-sharing.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 4841
+   },
+   {
+    "id": "TC-26",
+    "title": "TC-26 upload a file",
+    "file": "tests/ui/files-sharing.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 5715
+   },
+   {
+    "id": "TC-27",
+    "title": "TC-27 a downloaded file has the same content",
+    "file": "tests/ui/files-sharing.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 4365
+   },
+   {
+    "id": "TC-27",
+    "title": "TC-27 a downloaded file has the same content",
+    "file": "tests/ui/files-sharing.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 5227
+   },
+   {
+    "id": "TC-28",
+    "title": "TC-28 a visitor can open a share link without an account",
+    "file": "tests/ui/files-sharing.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 4710
+   },
+   {
+    "id": "TC-28",
+    "title": "TC-28 a visitor can open a share link without an account",
+    "file": "tests/ui/files-sharing.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 5733
+   },
+   {
+    "id": "TC-29",
+    "title": "TC-29 a deleted share link stops working",
+    "file": "tests/ui/files-sharing.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 898
+   },
+   {
+    "id": "TC-29",
+    "title": "TC-29 a deleted share link stops working",
+    "file": "tests/ui/files-sharing.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 1613
+   },
+   {
+    "id": "TC-33",
+    "title": "TC-33 role, CSS and XPath find the same elements",
+    "file": "tests/ui/locators.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 1211
+   },
+   {
+    "id": "TC-33",
+    "title": "TC-33 role, CSS and XPath find the same elements",
+    "file": "tests/ui/locators.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 2081
+   },
+   {
+    "id": "TC-17",
+    "title": "TC-17 add an item with the keyboard",
+    "file": "tests/ui/packing.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 5031
+   },
+   {
+    "id": "TC-17",
+    "title": "TC-17 add an item with the keyboard",
+    "file": "tests/ui/packing.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 5752
+   },
+   {
+    "id": "TC-18",
+    "title": "TC-18 ticking items moves the progress",
+    "file": "tests/ui/packing.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 5220
+   },
+   {
+    "id": "TC-18",
+    "title": "TC-18 ticking items moves the progress",
+    "file": "tests/ui/packing.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 5386
+   },
+   {
+    "id": "TC-19",
+    "title": "TC-19 the Open and Done filters split the list",
+    "file": "tests/ui/packing.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 4908
+   },
+   {
+    "id": "TC-19",
+    "title": "TC-19 the Open and Done filters split the list",
+    "file": "tests/ui/packing.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 5801
+   },
+   {
+    "id": "TC-20",
+    "title": "TC-20 delete an item",
+    "file": "tests/ui/packing.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 5009
+   },
+   {
+    "id": "TC-20",
+    "title": "TC-20 delete an item",
+    "file": "tests/ui/packing.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 5222
+   },
+   {
+    "id": "TC-13",
+    "title": "TC-13 add a place with coordinates",
+    "file": "tests/ui/planner.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 5692
+   },
+   {
+    "id": "TC-13",
+    "title": "TC-13 add a place with coordinates",
+    "file": "tests/ui/planner.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 6184
+   },
+   {
+    "id": "TC-14",
+    "title": "TC-14 searching filters the place list",
+    "file": "tests/ui/planner.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 3585
+   },
+   {
+    "id": "TC-14",
+    "title": "TC-14 searching filters the place list",
+    "file": "tests/ui/planner.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 4400
+   },
+   {
+    "id": "TC-15",
+    "title": "TC-15 drag a place onto a day",
+    "file": "tests/ui/planner.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 4208
+   },
+   {
+    "id": "TC-15",
+    "title": "TC-15 drag a place onto a day",
+    "file": "tests/ui/planner.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 4587
+   },
+   {
+    "id": "TC-16",
+    "title": "TC-16 clicking a pin opens the place",
+    "file": "tests/ui/planner.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 3558
+   },
+   {
+    "id": "TC-16",
+    "title": "TC-16 clicking a pin opens the place",
+    "file": "tests/ui/planner.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 4236
+   },
+   {
     "id": "TC-30",
     "title": "TC-30 dark mode is remembered after a reload",
     "file": "tests/ui/settings-admin.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 2632
+    "ms": 3448
    },
    {
     "id": "TC-30",
@@ -786,7 +786,7 @@
     "file": "tests/ui/settings-admin.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 3817
+    "ms": 3052
    },
    {
     "id": "TC-31",
@@ -794,7 +794,7 @@
     "file": "tests/ui/settings-admin.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 2889
+    "ms": 2543
    },
    {
     "id": "TC-31",
@@ -802,7 +802,7 @@
     "file": "tests/ui/settings-admin.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 3451
+    "ms": 2977
    },
    {
     "id": "TC-32",
@@ -810,7 +810,7 @@
     "file": "tests/ui/settings-admin.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 2093
+    "ms": 1427
    },
    {
     "id": "TC-32",
@@ -818,7 +818,7 @@
     "file": "tests/ui/settings-admin.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 2033
+    "ms": 1682
    },
    {
     "id": "TC-06",
@@ -826,7 +826,7 @@
     "file": "tests/ui/trips.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 3645
+    "ms": 3975
    },
    {
     "id": "TC-06",
@@ -834,7 +834,7 @@
     "file": "tests/ui/trips.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 4822
+    "ms": 4547
    },
    {
     "id": "TC-07",
@@ -842,7 +842,7 @@
     "file": "tests/ui/trips.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 3280
+    "ms": 2339
    },
    {
     "id": "TC-07",
@@ -850,7 +850,7 @@
     "file": "tests/ui/trips.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 3303
+    "ms": 3660
    },
    {
     "id": "TC-08",
@@ -858,7 +858,7 @@
     "file": "tests/ui/trips.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 5035
+    "ms": 4158
    },
    {
     "id": "TC-08",
@@ -866,7 +866,7 @@
     "file": "tests/ui/trips.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 5381
+    "ms": 6312
    },
    {
     "id": "TC-09",
@@ -874,7 +874,7 @@
     "file": "tests/ui/trips.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 6118
+    "ms": 6833
    },
    {
     "id": "TC-09",
@@ -882,7 +882,7 @@
     "file": "tests/ui/trips.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 7788
+    "ms": 7765
    },
    {
     "id": "TC-10",
@@ -890,7 +890,7 @@
     "file": "tests/ui/trips.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 3918
+    "ms": 3060
    },
    {
     "id": "TC-10",
@@ -898,7 +898,7 @@
     "file": "tests/ui/trips.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 5184
+    "ms": 5454
    },
    {
     "id": "TC-11",
@@ -906,7 +906,7 @@
     "file": "tests/ui/trips.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 7168
+    "ms": 6466
    },
    {
     "id": "TC-11",
@@ -914,7 +914,7 @@
     "file": "tests/ui/trips.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 9388
+    "ms": 8862
    },
    {
     "id": "TC-12",
@@ -922,7 +922,7 @@
     "file": "tests/ui/trips.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 4001
+    "ms": 4564
    },
    {
     "id": "TC-12",
@@ -930,7 +930,7 @@
     "file": "tests/ui/trips.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 7730
+    "ms": 5463
    },
    {
     "id": "TC-34",
@@ -938,7 +938,7 @@
     "file": "tests/api/api.spec.ts",
     "browser": "api",
     "outcome": "passed",
-    "ms": 275
+    "ms": 666
    },
    {
     "id": "TC-35",
@@ -946,7 +946,7 @@
     "file": "tests/api/api.spec.ts",
     "browser": "api",
     "outcome": "passed",
-    "ms": 135
+    "ms": 670
    },
    {
     "id": "TC-36",
@@ -954,7 +954,7 @@
     "file": "tests/api/api.spec.ts",
     "browser": "api",
     "outcome": "passed",
-    "ms": 108
+    "ms": 145
    },
    {
     "id": "TC-37",
@@ -962,7 +962,7 @@
     "file": "tests/api/api.spec.ts",
     "browser": "api",
     "outcome": "passed",
-    "ms": 97
+    "ms": 117
    },
    {
     "id": "TC-38",
@@ -970,7 +970,7 @@
     "file": "tests/api/api.spec.ts",
     "browser": "api",
     "outcome": "passed",
-    "ms": 98
+    "ms": 180
    },
    {
     "id": "TC-39",
@@ -978,7 +978,7 @@
     "file": "tests/api/api.spec.ts",
     "browser": "api",
     "outcome": "passed",
-    "ms": 81
+    "ms": 104
    },
    {
     "id": "TC-40",
@@ -986,7 +986,7 @@
     "file": "tests/api/api.spec.ts",
     "browser": "api",
     "outcome": "passed",
-    "ms": 4020
+    "ms": 4793
    },
    {
     "id": "TC-45",
@@ -994,7 +994,7 @@
     "file": "tests/visual/visual.spec.ts",
     "browser": "visual",
     "outcome": "passed",
-    "ms": 1597
+    "ms": 5130
    },
    {
     "id": "TC-46",
@@ -1002,7 +1002,7 @@
     "file": "tests/visual/visual.spec.ts",
     "browser": "visual",
     "outcome": "passed",
-    "ms": 3067
+    "ms": 2595
    },
    {
     "id": "TC-47",
@@ -1010,7 +1010,7 @@
     "file": "tests/visual/visual.spec.ts",
     "browser": "visual",
     "outcome": "passed",
-    "ms": 4623
+    "ms": 4803
    },
    {
     "id": "TC-48",
@@ -1018,7 +1018,7 @@
     "file": "tests/responsive/responsive.spec.ts",
     "browser": "responsive",
     "outcome": "passed",
-    "ms": 1461
+    "ms": 804
    },
    {
     "id": "TC-48",
@@ -1026,7 +1026,7 @@
     "file": "tests/responsive/responsive.spec.ts",
     "browser": "responsive",
     "outcome": "passed",
-    "ms": 1269
+    "ms": 1356
    },
    {
     "id": "TC-48",
@@ -1034,7 +1034,7 @@
     "file": "tests/responsive/responsive.spec.ts",
     "browser": "responsive",
     "outcome": "passed",
-    "ms": 1350
+    "ms": 1700
    },
    {
     "id": "TC-48",
@@ -1042,7 +1042,7 @@
     "file": "tests/responsive/responsive.spec.ts",
     "browser": "responsive",
     "outcome": "passed",
-    "ms": 1528
+    "ms": 868
    },
    {
     "id": "TC-49",
@@ -1050,14 +1050,14 @@
     "file": "tests/responsive/responsive.spec.ts",
     "browser": "responsive",
     "outcome": "passed",
-    "ms": 3393
+    "ms": 3444
    }
   ]
  },
  "new": {
   "version": "4.3.3",
-  "date": "2026-12-24T07:16:34.604Z",
-  "ms": 348296,
+  "date": "2026-12-25T10:30:36.168Z",
+  "ms": 309111,
   "tests": [
    {
     "id": "AI-01",
@@ -1065,7 +1065,7 @@
     "file": "tests/ai-generated/add-task.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 12192
+    "ms": 11156
    },
    {
     "id": "AI-01",
@@ -1073,7 +1073,7 @@
     "file": "tests/ai-generated/add-task.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 11974
+    "ms": 11650
    },
    {
     "id": "AI-02",
@@ -1081,7 +1081,7 @@
     "file": "tests/ai-generated/complete-task.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 16621
+    "ms": 14741
    },
    {
     "id": "AI-02",
@@ -1089,7 +1089,7 @@
     "file": "tests/ai-generated/complete-task.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 15859
+    "ms": 15513
    },
    {
     "id": "AI-04",
@@ -1097,7 +1097,7 @@
     "file": "tests/ai-generated/delete-task.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 12755
+    "ms": 11637
    },
    {
     "id": "AI-04",
@@ -1105,7 +1105,7 @@
     "file": "tests/ai-generated/delete-task.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 13373
+    "ms": 12101
    },
    {
     "id": "AI-03",
@@ -1113,7 +1113,7 @@
     "file": "tests/ai-generated/priority-sort.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 23316
+    "ms": 21228
    },
    {
     "id": "AI-03",
@@ -1121,7 +1121,39 @@
     "file": "tests/ai-generated/priority-sort.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 23766
+    "ms": 21746
+   },
+   {
+    "id": "TC-57",
+    "title": "TC-57 add a task",
+    "file": "tests/coded/todo.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 6186
+   },
+   {
+    "id": "TC-57",
+    "title": "TC-57 add a task",
+    "file": "tests/coded/todo.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 6244
+   },
+   {
+    "id": "TC-58",
+    "title": "TC-58 complete a task",
+    "file": "tests/coded/todo.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 8302
+   },
+   {
+    "id": "TC-58",
+    "title": "TC-58 complete a task",
+    "file": "tests/coded/todo.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 8525
    },
    {
     "id": "TC-59",
@@ -1129,7 +1161,7 @@
     "file": "tests/codegen/refactored.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 2527
+    "ms": 2688
    },
    {
     "id": "TC-59",
@@ -1137,7 +1169,7 @@
     "file": "tests/codegen/refactored.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 4237
+    "ms": 3631
    },
    {
     "id": "TC-50",
@@ -1145,7 +1177,7 @@
     "file": "tests/defects/defects.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 5635
+    "ms": 3376
    },
    {
     "id": "TC-50",
@@ -1153,7 +1185,7 @@
     "file": "tests/defects/defects.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 4441
+    "ms": 3816
    },
    {
     "id": "TC-51",
@@ -1161,7 +1193,7 @@
     "file": "tests/defects/defects.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 3595
+    "ms": 1121
    },
    {
     "id": "TC-51",
@@ -1169,7 +1201,7 @@
     "file": "tests/defects/defects.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 1797
+    "ms": 1346
    },
    {
     "id": "TC-52",
@@ -1177,7 +1209,7 @@
     "file": "tests/defects/defects.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 7613
+    "ms": 5778
    },
    {
     "id": "TC-52",
@@ -1185,7 +1217,7 @@
     "file": "tests/defects/defects.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 6408
+    "ms": 5975
    },
    {
     "id": "TC-53",
@@ -1193,7 +1225,7 @@
     "file": "tests/defects/defects.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 5195
+    "ms": 3845
    },
    {
     "id": "TC-53",
@@ -1201,7 +1233,7 @@
     "file": "tests/defects/defects.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 4597
+    "ms": 3899
    },
    {
     "id": "TC-54",
@@ -1209,7 +1241,7 @@
     "file": "tests/defects/found-by-us.spec.ts",
     "browser": "chrome",
     "outcome": "bug",
-    "ms": 7307
+    "ms": 6012
    },
    {
     "id": "TC-54",
@@ -1217,7 +1249,7 @@
     "file": "tests/defects/found-by-us.spec.ts",
     "browser": "webkit",
     "outcome": "bug",
-    "ms": 6445
+    "ms": 6104
    },
    {
     "id": "TC-55",
@@ -1225,7 +1257,7 @@
     "file": "tests/defects/found-by-us.spec.ts",
     "browser": "chrome",
     "outcome": "bug",
-    "ms": 13238
+    "ms": 11879
    },
    {
     "id": "TC-55",
@@ -1233,7 +1265,7 @@
     "file": "tests/defects/found-by-us.spec.ts",
     "browser": "webkit",
     "outcome": "bug",
-    "ms": 13552
+    "ms": 13056
    },
    {
     "id": "TC-56",
@@ -1241,7 +1273,7 @@
     "file": "tests/defects/found-by-us.spec.ts",
     "browser": "chrome",
     "outcome": "bug",
-    "ms": 311
+    "ms": 300
    },
    {
     "id": "TC-56",
@@ -1249,39 +1281,7 @@
     "file": "tests/defects/found-by-us.spec.ts",
     "browser": "webkit",
     "outcome": "bug",
-    "ms": 427
-   },
-   {
-    "id": "TC-57",
-    "title": "TC-57 add a task",
-    "file": "tests/manual/todo.spec.ts",
-    "browser": "chrome",
-    "outcome": "todo",
-    "ms": 0
-   },
-   {
-    "id": "TC-57",
-    "title": "TC-57 add a task",
-    "file": "tests/manual/todo.spec.ts",
-    "browser": "webkit",
-    "outcome": "todo",
-    "ms": 0
-   },
-   {
-    "id": "TC-58",
-    "title": "TC-58 complete a task",
-    "file": "tests/manual/todo.spec.ts",
-    "browser": "chrome",
-    "outcome": "todo",
-    "ms": 0
-   },
-   {
-    "id": "TC-58",
-    "title": "TC-58 complete a task",
-    "file": "tests/manual/todo.spec.ts",
-    "browser": "webkit",
-    "outcome": "todo",
-    "ms": 0
+    "ms": 416
    },
    {
     "id": "TC-41",
@@ -1289,7 +1289,7 @@
     "file": "tests/mocking/network.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 822
+    "ms": 1302
    },
    {
     "id": "TC-41",
@@ -1297,7 +1297,7 @@
     "file": "tests/mocking/network.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 1808
+    "ms": 1675
    },
    {
     "id": "TC-42",
@@ -1305,7 +1305,7 @@
     "file": "tests/mocking/network.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 1363
+    "ms": 1338
    },
    {
     "id": "TC-42",
@@ -1313,7 +1313,7 @@
     "file": "tests/mocking/network.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 2559
+    "ms": 2439
    },
    {
     "id": "TC-43",
@@ -1321,7 +1321,7 @@
     "file": "tests/mocking/network.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 1459
+    "ms": 1417
    },
    {
     "id": "TC-43",
@@ -1329,7 +1329,7 @@
     "file": "tests/mocking/network.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 1903
+    "ms": 1862
    },
    {
     "id": "TC-44",
@@ -1337,7 +1337,7 @@
     "file": "tests/mocking/network.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 8506
+    "ms": 7978
    },
    {
     "id": "TC-44",
@@ -1345,7 +1345,7 @@
     "file": "tests/mocking/network.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 8851
+    "ms": 9019
    },
    {
     "id": "",
@@ -1353,7 +1353,7 @@
     "file": "tests/seed.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 3671
+    "ms": 3999
    },
    {
     "id": "",
@@ -1361,7 +1361,7 @@
     "file": "tests/seed.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 4928
+    "ms": 4403
    },
    {
     "id": "TC-04",
@@ -1369,7 +1369,7 @@
     "file": "tests/ui/auth.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 2591
+    "ms": 2373
    },
    {
     "id": "TC-04",
@@ -1377,7 +1377,7 @@
     "file": "tests/ui/auth.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 3830
+    "ms": 3371
    },
    {
     "id": "TC-01",
@@ -1385,7 +1385,7 @@
     "file": "tests/ui/auth.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 5917
+    "ms": 5475
    },
    {
     "id": "TC-01",
@@ -1393,7 +1393,7 @@
     "file": "tests/ui/auth.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 6807
+    "ms": 5822
    },
    {
     "id": "TC-02",
@@ -1401,7 +1401,7 @@
     "file": "tests/ui/auth.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 3201
+    "ms": 2703
    },
    {
     "id": "TC-02",
@@ -1409,7 +1409,7 @@
     "file": "tests/ui/auth.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 3518
+    "ms": 3238
    },
    {
     "id": "TC-02",
@@ -1417,7 +1417,7 @@
     "file": "tests/ui/auth.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 3068
+    "ms": 2668
    },
    {
     "id": "TC-02",
@@ -1425,7 +1425,7 @@
     "file": "tests/ui/auth.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 3858
+    "ms": 3132
    },
    {
     "id": "TC-02",
@@ -1433,7 +1433,7 @@
     "file": "tests/ui/auth.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 3109
+    "ms": 2762
    },
    {
     "id": "TC-02",
@@ -1441,7 +1441,7 @@
     "file": "tests/ui/auth.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 3505
+    "ms": 3094
    },
    {
     "id": "TC-03",
@@ -1449,7 +1449,7 @@
     "file": "tests/ui/auth.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 6513
+    "ms": 5912
    },
    {
     "id": "TC-03",
@@ -1457,7 +1457,7 @@
     "file": "tests/ui/auth.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 6620
+    "ms": 6005
    },
    {
     "id": "TC-05",
@@ -1465,7 +1465,7 @@
     "file": "tests/ui/auth.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 1709
+    "ms": 1396
    },
    {
     "id": "TC-05",
@@ -1473,7 +1473,7 @@
     "file": "tests/ui/auth.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 2063
+    "ms": 1826
    },
    {
     "id": "TC-21",
@@ -1481,7 +1481,7 @@
     "file": "tests/ui/costs.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 8256
+    "ms": 6261
    },
    {
     "id": "TC-21",
@@ -1489,7 +1489,7 @@
     "file": "tests/ui/costs.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 7309
+    "ms": 7150
    },
    {
     "id": "TC-22",
@@ -1497,7 +1497,7 @@
     "file": "tests/ui/costs.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 7694
+    "ms": 4991
    },
    {
     "id": "TC-22",
@@ -1505,7 +1505,7 @@
     "file": "tests/ui/costs.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 6390
+    "ms": 5553
    },
    {
     "id": "TC-23",
@@ -1513,7 +1513,7 @@
     "file": "tests/ui/costs.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 5080
+    "ms": 3899
    },
    {
     "id": "TC-23",
@@ -1521,7 +1521,7 @@
     "file": "tests/ui/costs.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 4752
+    "ms": 4162
    },
    {
     "id": "TC-23",
@@ -1529,7 +1529,7 @@
     "file": "tests/ui/costs.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 4276
+    "ms": 3943
    },
    {
     "id": "TC-23",
@@ -1537,7 +1537,7 @@
     "file": "tests/ui/costs.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 4273
+    "ms": 3976
    },
    {
     "id": "TC-23",
@@ -1545,7 +1545,7 @@
     "file": "tests/ui/costs.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 4386
+    "ms": 4093
    },
    {
     "id": "TC-23",
@@ -1553,7 +1553,7 @@
     "file": "tests/ui/costs.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 4519
+    "ms": 4148
    },
    {
     "id": "TC-23",
@@ -1561,7 +1561,7 @@
     "file": "tests/ui/costs.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 4219
+    "ms": 3589
    },
    {
     "id": "TC-23",
@@ -1569,7 +1569,7 @@
     "file": "tests/ui/costs.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 4645
+    "ms": 4411
    },
    {
     "id": "TC-23",
@@ -1577,7 +1577,7 @@
     "file": "tests/ui/costs.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 3955
+    "ms": 3651
    },
    {
     "id": "TC-23",
@@ -1585,7 +1585,7 @@
     "file": "tests/ui/costs.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 4301
+    "ms": 4537
    },
    {
     "id": "TC-24",
@@ -1593,7 +1593,7 @@
     "file": "tests/ui/costs.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 4744
+    "ms": 4221
    },
    {
     "id": "TC-24",
@@ -1601,7 +1601,7 @@
     "file": "tests/ui/costs.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 5151
+    "ms": 4798
    },
    {
     "id": "TC-25",
@@ -1609,7 +1609,7 @@
     "file": "tests/ui/costs.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 5405
+    "ms": 4448
    },
    {
     "id": "TC-25",
@@ -1617,7 +1617,7 @@
     "file": "tests/ui/costs.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 4512
+    "ms": 4577
    },
    {
     "id": "TC-26",
@@ -1625,7 +1625,7 @@
     "file": "tests/ui/files-sharing.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 5043
+    "ms": 4919
    },
    {
     "id": "TC-26",
@@ -1633,7 +1633,7 @@
     "file": "tests/ui/files-sharing.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 6123
+    "ms": 5307
    },
    {
     "id": "TC-27",
@@ -1641,7 +1641,7 @@
     "file": "tests/ui/files-sharing.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 4483
+    "ms": 4433
    },
    {
     "id": "TC-27",
@@ -1649,7 +1649,7 @@
     "file": "tests/ui/files-sharing.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 4920
+    "ms": 5187
    },
    {
     "id": "TC-28",
@@ -1657,7 +1657,7 @@
     "file": "tests/ui/files-sharing.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 5568
+    "ms": 5149
    },
    {
     "id": "TC-28",
@@ -1665,7 +1665,7 @@
     "file": "tests/ui/files-sharing.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 6383
+    "ms": 5672
    },
    {
     "id": "TC-29",
@@ -1673,7 +1673,7 @@
     "file": "tests/ui/files-sharing.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 1577
+    "ms": 1003
    },
    {
     "id": "TC-29",
@@ -1681,7 +1681,7 @@
     "file": "tests/ui/files-sharing.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 1694
+    "ms": 1481
    },
    {
     "id": "TC-33",
@@ -1689,7 +1689,7 @@
     "file": "tests/ui/locators.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 981
+    "ms": 1025
    },
    {
     "id": "TC-33",
@@ -1697,7 +1697,7 @@
     "file": "tests/ui/locators.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 2255
+    "ms": 1989
    },
    {
     "id": "TC-17",
@@ -1705,7 +1705,7 @@
     "file": "tests/ui/packing.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 5525
+    "ms": 4953
    },
    {
     "id": "TC-17",
@@ -1713,7 +1713,7 @@
     "file": "tests/ui/packing.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 6197
+    "ms": 5769
    },
    {
     "id": "TC-18",
@@ -1721,7 +1721,7 @@
     "file": "tests/ui/packing.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 5170
+    "ms": 5416
    },
    {
     "id": "TC-18",
@@ -1729,7 +1729,7 @@
     "file": "tests/ui/packing.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 5728
+    "ms": 5289
    },
    {
     "id": "TC-19",
@@ -1737,7 +1737,7 @@
     "file": "tests/ui/packing.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 5799
+    "ms": 5162
    },
    {
     "id": "TC-19",
@@ -1745,7 +1745,7 @@
     "file": "tests/ui/packing.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 6894
+    "ms": 5865
    },
    {
     "id": "TC-20",
@@ -1753,7 +1753,7 @@
     "file": "tests/ui/packing.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 4709
+    "ms": 4450
    },
    {
     "id": "TC-20",
@@ -1761,7 +1761,7 @@
     "file": "tests/ui/packing.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 6201
+    "ms": 5162
    },
    {
     "id": "TC-13",
@@ -1769,7 +1769,7 @@
     "file": "tests/ui/planner.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 6042
+    "ms": 5741
    },
    {
     "id": "TC-13",
@@ -1777,7 +1777,7 @@
     "file": "tests/ui/planner.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 7335
+    "ms": 6193
    },
    {
     "id": "TC-14",
@@ -1785,7 +1785,7 @@
     "file": "tests/ui/planner.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 4121
+    "ms": 3983
    },
    {
     "id": "TC-14",
@@ -1793,111 +1793,111 @@
     "file": "tests/ui/planner.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 4863
+    "ms": 4307
    },
    {
     "id": "TC-15",
     "title": "TC-15 drag a place onto a day",
     "file": "tests/ui/planner.spec.ts",
     "browser": "chrome",
+    "outcome": "passed",
+    "ms": 3826
+   },
+   {
+    "id": "TC-15",
+    "title": "TC-15 drag a place onto a day",
+    "file": "tests/ui/planner.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 4627
+   },
+   {
+    "id": "TC-16",
+    "title": "TC-16 clicking a pin opens the place",
+    "file": "tests/ui/planner.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 3418
+   },
+   {
+    "id": "TC-16",
+    "title": "TC-16 clicking a pin opens the place",
+    "file": "tests/ui/planner.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 4158
+   },
+   {
+    "id": "TC-30",
+    "title": "TC-30 dark mode is remembered after a reload",
+    "file": "tests/ui/settings-admin.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 2752
+   },
+   {
+    "id": "TC-30",
+    "title": "TC-30 dark mode is remembered after a reload",
+    "file": "tests/ui/settings-admin.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 3210
+   },
+   {
+    "id": "TC-31",
+    "title": "TC-31 the language can be changed",
+    "file": "tests/ui/settings-admin.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 2586
+   },
+   {
+    "id": "TC-31",
+    "title": "TC-31 the language can be changed",
+    "file": "tests/ui/settings-admin.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 2153
+   },
+   {
+    "id": "TC-32",
+    "title": "TC-32 the user list shows each account and its role",
+    "file": "tests/ui/settings-admin.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 1289
+   },
+   {
+    "id": "TC-32",
+    "title": "TC-32 the user list shows each account and its role",
+    "file": "tests/ui/settings-admin.spec.ts",
+    "browser": "webkit",
+    "outcome": "passed",
+    "ms": 1985
+   },
+   {
+    "id": "TC-06",
+    "title": "TC-06 create a trip",
+    "file": "tests/ui/trips.spec.ts",
+    "browser": "chrome",
+    "outcome": "passed",
+    "ms": 3102
+   },
+   {
+    "id": "TC-06",
+    "title": "TC-06 create a trip",
+    "file": "tests/ui/trips.spec.ts",
+    "browser": "webkit",
     "outcome": "passed",
     "ms": 4229
    },
    {
-    "id": "TC-15",
-    "title": "TC-15 drag a place onto a day",
-    "file": "tests/ui/planner.spec.ts",
-    "browser": "webkit",
-    "outcome": "passed",
-    "ms": 5434
-   },
-   {
-    "id": "TC-16",
-    "title": "TC-16 clicking a pin opens the place",
-    "file": "tests/ui/planner.spec.ts",
-    "browser": "chrome",
-    "outcome": "passed",
-    "ms": 3746
-   },
-   {
-    "id": "TC-16",
-    "title": "TC-16 clicking a pin opens the place",
-    "file": "tests/ui/planner.spec.ts",
-    "browser": "webkit",
-    "outcome": "passed",
-    "ms": 4209
-   },
-   {
-    "id": "TC-30",
-    "title": "TC-30 dark mode is remembered after a reload",
-    "file": "tests/ui/settings-admin.spec.ts",
-    "browser": "chrome",
-    "outcome": "passed",
-    "ms": 2573
-   },
-   {
-    "id": "TC-30",
-    "title": "TC-30 dark mode is remembered after a reload",
-    "file": "tests/ui/settings-admin.spec.ts",
-    "browser": "webkit",
-    "outcome": "passed",
-    "ms": 3322
-   },
-   {
-    "id": "TC-31",
-    "title": "TC-31 the language can be changed",
-    "file": "tests/ui/settings-admin.spec.ts",
-    "browser": "chrome",
-    "outcome": "passed",
-    "ms": 2128
-   },
-   {
-    "id": "TC-31",
-    "title": "TC-31 the language can be changed",
-    "file": "tests/ui/settings-admin.spec.ts",
-    "browser": "webkit",
-    "outcome": "passed",
-    "ms": 2869
-   },
-   {
-    "id": "TC-32",
-    "title": "TC-32 the user list shows each account and its role",
-    "file": "tests/ui/settings-admin.spec.ts",
-    "browser": "chrome",
-    "outcome": "passed",
-    "ms": 1738
-   },
-   {
-    "id": "TC-32",
-    "title": "TC-32 the user list shows each account and its role",
-    "file": "tests/ui/settings-admin.spec.ts",
-    "browser": "webkit",
-    "outcome": "passed",
-    "ms": 2132
-   },
-   {
-    "id": "TC-06",
-    "title": "TC-06 create a trip",
-    "file": "tests/ui/trips.spec.ts",
-    "browser": "chrome",
-    "outcome": "passed",
-    "ms": 4285
-   },
-   {
-    "id": "TC-06",
-    "title": "TC-06 create a trip",
-    "file": "tests/ui/trips.spec.ts",
-    "browser": "webkit",
-    "outcome": "passed",
-    "ms": 4491
-   },
-   {
     "id": "TC-07",
     "title": "TC-07 a trip needs a title",
     "file": "tests/ui/trips.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 3006
+    "ms": 2881
    },
    {
     "id": "TC-07",
@@ -1905,7 +1905,7 @@
     "file": "tests/ui/trips.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 4390
+    "ms": 3211
    },
    {
     "id": "TC-08",
@@ -1913,7 +1913,7 @@
     "file": "tests/ui/trips.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 3986
+    "ms": 4059
    },
    {
     "id": "TC-08",
@@ -1921,7 +1921,7 @@
     "file": "tests/ui/trips.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 6277
+    "ms": 5475
    },
    {
     "id": "TC-09",
@@ -1929,7 +1929,7 @@
     "file": "tests/ui/trips.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 6694
+    "ms": 5876
    },
    {
     "id": "TC-09",
@@ -1937,7 +1937,7 @@
     "file": "tests/ui/trips.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 8338
+    "ms": 7340
    },
    {
     "id": "TC-10",
@@ -1945,7 +1945,7 @@
     "file": "tests/ui/trips.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 3318
+    "ms": 3143
    },
    {
     "id": "TC-10",
@@ -1953,7 +1953,7 @@
     "file": "tests/ui/trips.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 5979
+    "ms": 4800
    },
    {
     "id": "TC-11",
@@ -1961,7 +1961,7 @@
     "file": "tests/ui/trips.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 6501
+    "ms": 6321
    },
    {
     "id": "TC-11",
@@ -1969,7 +1969,7 @@
     "file": "tests/ui/trips.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 9439
+    "ms": 6874
    },
    {
     "id": "TC-12",
@@ -1977,7 +1977,7 @@
     "file": "tests/ui/trips.spec.ts",
     "browser": "chrome",
     "outcome": "passed",
-    "ms": 4585
+    "ms": 3893
    },
    {
     "id": "TC-12",
@@ -1985,7 +1985,7 @@
     "file": "tests/ui/trips.spec.ts",
     "browser": "webkit",
     "outcome": "passed",
-    "ms": 7218
+    "ms": 4743
    },
    {
     "id": "TC-34",
@@ -1993,7 +1993,7 @@
     "file": "tests/api/api.spec.ts",
     "browser": "api",
     "outcome": "passed",
-    "ms": 362
+    "ms": 228
    },
    {
     "id": "TC-35",
@@ -2001,31 +2001,31 @@
     "file": "tests/api/api.spec.ts",
     "browser": "api",
     "outcome": "passed",
-    "ms": 501
+    "ms": 240
    },
    {
     "id": "TC-36",
     "title": "TC-36 PATCH stars a file and stars it off again",
-    "file": "tests/api/api.spec.ts",
-    "browser": "api",
-    "outcome": "passed",
-    "ms": 147
-   },
-   {
-    "id": "TC-37",
-    "title": "TC-37 requests without a session get 401",
     "file": "tests/api/api.spec.ts",
     "browser": "api",
     "outcome": "passed",
     "ms": 91
    },
    {
+    "id": "TC-37",
+    "title": "TC-37 requests without a session get 401",
+    "file": "tests/api/api.spec.ts",
+    "browser": "api",
+    "outcome": "passed",
+    "ms": 81
+   },
+   {
     "id": "TC-38",
     "title": "TC-38 one user cannot read, change or delete another user's trip",
     "file": "tests/api/api.spec.ts",
     "browser": "api",
     "outcome": "passed",
-    "ms": 135
+    "ms": 98
    },
    {
     "id": "TC-39",
@@ -2033,7 +2033,7 @@
     "file": "tests/api/api.spec.ts",
     "browser": "api",
     "outcome": "passed",
-    "ms": 98
+    "ms": 80
    },
    {
     "id": "TC-40",
@@ -2041,7 +2041,7 @@
     "file": "tests/api/api.spec.ts",
     "browser": "api",
     "outcome": "passed",
-    "ms": 4080
+    "ms": 4016
    },
    {
     "id": "TC-45",
@@ -2049,7 +2049,7 @@
     "file": "tests/visual/visual.spec.ts",
     "browser": "visual",
     "outcome": "passed",
-    "ms": 2017
+    "ms": 1592
    },
    {
     "id": "TC-46",
@@ -2057,7 +2057,7 @@
     "file": "tests/visual/visual.spec.ts",
     "browser": "visual",
     "outcome": "passed",
-    "ms": 2913
+    "ms": 3291
    },
    {
     "id": "TC-47",
@@ -2065,7 +2065,7 @@
     "file": "tests/visual/visual.spec.ts",
     "browser": "visual",
     "outcome": "passed",
-    "ms": 4171
+    "ms": 4062
    },
    {
     "id": "TC-48",
@@ -2073,7 +2073,7 @@
     "file": "tests/responsive/responsive.spec.ts",
     "browser": "responsive",
     "outcome": "passed",
-    "ms": 1502
+    "ms": 1394
    },
    {
     "id": "TC-48",
@@ -2081,7 +2081,7 @@
     "file": "tests/responsive/responsive.spec.ts",
     "browser": "responsive",
     "outcome": "passed",
-    "ms": 1298
+    "ms": 704
    },
    {
     "id": "TC-48",
@@ -2089,7 +2089,7 @@
     "file": "tests/responsive/responsive.spec.ts",
     "browser": "responsive",
     "outcome": "passed",
-    "ms": 1128
+    "ms": 618
    },
    {
     "id": "TC-48",
@@ -2097,7 +2097,7 @@
     "file": "tests/responsive/responsive.spec.ts",
     "browser": "responsive",
     "outcome": "passed",
-    "ms": 876
+    "ms": 1388
    },
    {
     "id": "TC-49",
@@ -2105,7 +2105,7 @@
     "file": "tests/responsive/responsive.spec.ts",
     "browser": "responsive",
     "outcome": "passed",
-    "ms": 3404
+    "ms": 3431
    }
   ]
  }
