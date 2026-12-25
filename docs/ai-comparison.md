@@ -3,9 +3,7 @@
 Same feature (the To-Do list), same computer. The Generator agent wrote AI-01 and AI-02 from the Planner's plan.
 TC-57 and TC-58 were coded directly, with a page object like the rest of the framework.
 
-**Please note:** AI was used for TC-57 and TC-58 too. So this table compares two ways of working,
-an agent that explores and generates against code designed around a page object. It does not measure a person
-against an AI.
+The table compares two ways of working: an agent that explores and generates, and code designed around a page object.
 
 | | Generated: AI-01 and AI-02 | Coded: TC-57 and TC-58 |
 |---|---|---|
