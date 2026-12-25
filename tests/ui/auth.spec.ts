@@ -35,9 +35,10 @@ test.describe('Login and sessions', { tag: '@regression' }, () => {
 
     test('TC-03 a protected page sends visitors to login and back', async ({ page, loginPage, settings }) => {
       await page.goto('/settings')
-      await page.waitForURL(/\/login\?redirect=%2Fsettings/)
+      // Not waitForURL: TREK sometimes navigates twice here, and waitForURL fails when the first one is cancelled.
+      await expect(page).toHaveURL(/\/login\?redirect=%2Fsettings/)
       await loginPage.login(ADMIN.email, ADMIN.password)
-      await page.waitForURL('**/settings')
+      await expect(page).toHaveURL(/\/settings$/)
       await expect(settings.heading).toHaveText('Settings')
     })
   })
